@@ -1,0 +1,1947 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberNetra – Vigilance Beyond Vision</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800;900&family=Noto+Sans+Odia:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="cyber-background">
+        
+    </div>
+        <div class="network-lines"></div>
+        <div class="data-particles"></div>
+        <div class="holographic-overlay"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-icon">
+                    <i class="fas fa-shield-alt"></i>
+                    <div class="logo-glow"></div>
+                </div>
+                <span class="logo-text" data-i18n="nav.logo">CyberNetra</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#dashboard" class="nav-link active" data-section="dashboard">
+                    <i class="fas fa-tachometer-alt"></i> 
+                    <span data-i18n="nav.dashboard">Dashboard</span>
+                </a>
+                <a href="#phishing" class="nav-link" data-section="phishing">
+                    <i class="fas fa-fish"></i> 
+                    <span data-i18n="nav.threatDetection">Threat Detection</span>
+                </a>
+                <a href="#training" class="nav-link" data-section="training">
+                    <i class="fas fa-graduation-cap"></i> 
+                    <span data-i18n="nav.training">Training</span>
+                </a>
+                <a href="#chatbot" class="nav-link" data-section="chatbot">
+                    <i class="fas fa-robot"></i> 
+                    <span data-i18n="nav.aiAssistant">AI Assistant</span>
+                </a>
+                <a href="#campaigns" class="nav-link" data-section="campaigns">
+                    <i class="fas fa-bullhorn"></i> 
+                    <span data-i18n="nav.campaigns">Awareness Campaigns</span>
+                </a>
+                <a href="#gameplay" class="nav-link" data-section="gameplay">
+                    <i class="fas fa-user-secret"></i> 
+                    <span data-i18n="nav.gameplay">Digital Detective</span>
+                </a>
+                <a href="../phishing-simulator/simulator.html" class="nav-link" target="_blank">
+                    <i class="fas fa-gamepad"></i> 
+                    <span data-i18n="nav.phishingSimulator">Phishing Simulator</span>
+                </a>
+            </div>
+            <div class="nav-user">
+                <div class="language-switcher">
+                    <button id="lang-switcher" class="lang-btn" aria-label="Language Switcher">
+                        <i class="fas fa-globe"></i>
+                        <span id="current-lang">EN</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div id="lang-dropdown" class="lang-dropdown">
+                        <button class="lang-option" data-lang="en">
+                            <span>English</span>
+                            <span class="lang-code">EN</span>
+                        </button>
+                        <button class="lang-option" data-lang="od">
+                            <span>ଓଡ଼ିଆ</span>
+                            <span class="lang-code">OD</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="user-avatar">
+                    <i class="fas fa-user"></i>
+                </div>
+                <span class="user-info">
+                    <span class="user-name" data-i18n="user.demoUser">User</span>
+                    <span class="user-status" data-i18n="user.online">Online</span>
+                </span>
+            </div>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="title-line" data-i18n="hero.title">Police Command Task Force</span>
+                        
+                    </h1>
+                    <p class="hero-subtitle" data-i18n="hero.subtitle">
+                        Official mission interface for cyber police officers, academy cadets, and digital forensics teams.
+                        Run coordinated takedowns, preserve evidence, and broadcast cyber alerts with law-enforcement rigor.
+                    </p>
+                    <div class="hero-actions">
+                        <button class="btn btn-primary btn-glow">
+                            <i class="fas fa-shield-alt"></i>
+                            <span data-i18n="hero.enterCommand">Enter Command</span>
+                        </button>
+                        <button class="btn btn-secondary">
+                            <i class="fas fa-fingerprint"></i>
+                            <span data-i18n="hero.scanEvidence">Scan Evidence</span>
+                        </button>
+                    </div>
+                    <div class="hero-mission-grid">
+                        <div class="mission-card">
+                            <i class="fas fa-database"></i>
+                            <div>
+                                <span class="mission-label" data-i18n="hero.casesAnalyzed">Cases Analyzed</span>
+                                <span class="mission-value">1,286</span>
+                            </div>
+                        </div>
+                        <div class="mission-card">
+                            <i class="fas fa-fingerprint"></i>
+                            <div>
+                                <span class="mission-label" data-i18n="hero.evidenceLogged">Evidence Logged</span>
+                                <span class="mission-value">4.7 TB</span>
+                            </div>
+                        </div>
+                        <div class="mission-card">
+                            <i class="fas fa-stopwatch"></i>
+                            <div>
+                                <span class="mission-label" data-i18n="hero.averageResponse">Average Response</span>
+                                <span class="mission-value">02:45</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="cyber-cube">
+                        <div class="cube-face front"></div>
+                        <div class="cube-face back"></div>
+                        <div class="cube-face right"></div>
+                        <div class="cube-face left"></div>
+                        <div class="cube-face top"></div>
+                        <div class="cube-face bottom"></div>
+                    </div>
+                    <div class="floating-elements">
+                        <div class="floating-icon icon-1"><i class="fas fa-shield-alt"></i></div>
+                        <div class="floating-icon icon-2"><i class="fas fa-lock"></i></div>
+                        <div class="floating-icon icon-3"><i class="fas fa-eye"></i></div>
+                        <div class="floating-icon icon-4"><i class="fas fa-brain"></i></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cyber Alert Tape -->
+        <section class="caution-banner">
+            <div class="caution-stripes" aria-hidden="true"></div>
+            <div class="caution-tape" data-text="CYBER ALERT — DO NOT SHARE DATA — DIGITAL CRIME SCENE — SECURE CHANNELS ONLY">
+                <span data-i18n="caution.tapeText">CYBER ALERT — DO NOT SHARE DATA — DIGITAL CRIME SCENE — SECURE CHANNELS ONLY</span>
+            </div>
+            <div class="caution-content">
+                <i class="fas fa-exclamation-triangle"></i>
+                <p data-i18n="caution.message">Active Investigation: All transmissions monitored by the Police Cyber Crime Unit.</p>
+            </div>
+        </section>
+
+        <!-- Investigation Framework -->
+        <section class="taskforce-section">
+            <div class="taskforce-container">
+                <div class="taskforce-heading">
+                    <span class="taskforce-badge" data-i18n="missionPillars.badge">Cyber Police Directive 07</span>
+                    <h2 data-i18n="missionPillars.title">Mission Pillars</h2>
+                    <p data-i18n="missionPillars.description">
+                        Each division keeps our cadets sharp—combining law enforcement discipline,
+                        cybersecurity expertise, and student-friendly storytelling to make every lesson
+                        feel like an official operation.
+                    </p>
+                </div>
+                <div class="taskforce-grid">
+                    <article class="taskforce-card">
+                        <div class="card-icon">
+                            <i class="fas fa-shield-virus"></i>
+                        </div>
+                        <h3 data-i18n="missionPillars.digitalPatrols.title">Digital Patrols</h3>
+                        <p data-i18n="missionPillars.digitalPatrols.description">Live dashboards visualize campus-wide alerts, flag anomalies, and replay incident footage to reinforce smarter decisions.</p>
+                        <ul>
+                            <li data-i18n="missionPillars.digitalPatrols.features.0">Adaptive alert levels</li>
+                            <li data-i18n="missionPillars.digitalPatrols.features.1">Geo-tagged incidents</li>
+                            <li data-i18n="missionPillars.digitalPatrols.features.2">Threat playback timelines</li>
+                        </ul>
+                    </article>
+                    <article class="taskforce-card">
+                        <div class="card-icon">
+                            <i class="fas fa-microscope"></i>
+                        </div>
+                        <h3 data-i18n="missionPillars.forensicsLab.title">Forensics Lab</h3>
+                        <p data-i18n="missionPillars.forensicsLab.description">Students dissect phishing samples, decrypt metadata, and compare evidence with real-world police case files.</p>
+                        <ul>
+                            <li data-i18n="missionPillars.forensicsLab.features.0">Packet capture stories</li>
+                            <li data-i18n="missionPillars.forensicsLab.features.1">Artifact heatmaps</li>
+                            <li data-i18n="missionPillars.forensicsLab.features.2">Case dossier exports</li>
+                        </ul>
+                    </article>
+                    <article class="taskforce-card">
+                        <div class="card-icon">
+                            <i class="fas fa-user-shield"></i>
+                        </div>
+                        <h3 data-i18n="missionPillars.cadetAcademy.title">Cadet Academy</h3>
+                        <p data-i18n="missionPillars.cadetAcademy.description">Level-based training routes gamify awareness, awarding badges for precision, teamwork, and mission readiness.</p>
+                        <ul>
+                            <li data-i18n="missionPillars.cadetAcademy.features.0">Scenario-based quizzes</li>
+                            <li data-i18n="missionPillars.cadetAcademy.features.1">Badge & ribbon system</li>
+                            <li data-i18n="missionPillars.cadetAcademy.features.2">Mentor feedback loops</li>
+                        </ul>
+                    </article>
+                    <article class="taskforce-card">
+                        <div class="card-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h3 data-i18n="missionPillars.incidentDesk.title">Incident Desk</h3>
+                        <p data-i18n="missionPillars.incidentDesk.description">Rapid triage templates guide students through escalation scripts, evidence uploads, and communication drills.</p>
+                        <ul>
+                            <li data-i18n="missionPillars.incidentDesk.features.0">One-click escalation</li>
+                            <li data-i18n="missionPillars.incidentDesk.features.1">Secure evidence vault</li>
+                            <li data-i18n="missionPillars.incidentDesk.features.2">Ready-to-send briefings</li>
+                        </ul>
+                    </article>
+                </div>
+                <div class="taskforce-ribbon">
+                    <div class="ribbon-item">
+                        <span class="ribbon-label" data-i18n="missionPillars.ribbon.cadetFocus">Cadet Focus</span>
+                        <strong data-i18n="missionPillars.ribbon.cadetFocusValue">Middle & High School</strong>
+                    </div>
+                    <div class="ribbon-item">
+                        <span class="ribbon-label" data-i18n="missionPillars.ribbon.missionTempo">Mission Tempo</span>
+                        <strong data-i18n="missionPillars.ribbon.missionTempoValue">24/7 Monitoring</strong>
+                    </div>
+                    <div class="ribbon-item">
+                        <span class="ribbon-label" data-i18n="missionPillars.ribbon.secureNodes">Secure Nodes</span>
+                        <strong data-i18n="missionPillars.ribbon.secureNodesValue">56 Smart Campuses</strong>
+                    </div>
+                    <div class="ribbon-item">
+                        <span class="ribbon-label" data-i18n="missionPillars.ribbon.leadAgency">Lead Agency</span>
+                        <strong data-i18n="missionPillars.ribbon.leadAgencyValue">Cyber Police Alliance</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Investigation Tools -->
+        <section class="investigation-section">
+            <div class="section-header">
+                <h1 data-i18n="investigation.title">Investigation Control Deck</h1>
+                <p data-i18n="investigation.subtitle">Deploy shield-grade modules built for cyber police investigators, digital forensics examiners, and campus response chiefs.</p>
+            </div>
+            <div class="investigation-grid">
+                <article class="investigation-card">
+                    <div class="card-top">
+                        <i class="fas fa-id-badge badge-icon"></i>
+                        <span class="card-label">Ops-001</span>
+                    </div>
+                    <h3 data-i18n="investigation.threatSurveillance.title">Threat Surveillance Desk</h3>
+                    <p data-i18n="investigation.threatSurveillance.description">Cross-reference campus telemetry with law-enforcement intel feeds, broadcast alerts, and trigger blue-siren lockdowns.</p>
+                    <ul>
+                        <li><i class="fas fa-shield-virus"></i> <span data-i18n="investigation.threatSurveillance.features.0">Shield-ready dashboards</span></li>
+                        <li><i class="fas fa-eye"></i> <span data-i18n="investigation.threatSurveillance.features.1">Live patrol modes</span></li>
+                        <li><i class="fas fa-lightbulb"></i> <span data-i18n="investigation.threatSurveillance.features.2">AI escalation tips</span></li>
+                    </ul>
+                </article>
+                <article class="investigation-card fingerprint">
+                    <div class="card-top">
+                        <i class="fas fa-fingerprint badge-icon"></i>
+                        <span class="card-label">Lab-214B</span>
+                    </div>
+                    <h3 data-i18n="investigation.evidenceChain.title">Evidence & Chain of Custody</h3>
+                    <p data-i18n="investigation.evidenceChain.description">Secure locker for packet captures, device dumps, and student reports with audit trails designed for court-ready cases.</p>
+                    <ul>
+                        <li><i class="fas fa-lock"></i> <span data-i18n="investigation.evidenceChain.features.0">Tamper-proof lockers</span></li>
+                        <li><i class="fas fa-clipboard"></i> <span data-i18n="investigation.evidenceChain.features.1">Custody manifests</span></li>
+                        <li><i class="fas fa-download"></i> <span data-i18n="investigation.evidenceChain.features.2">Rapid export packs</span></li>
+                    </ul>
+                </article>
+                <article class="investigation-card">
+                    <div class="card-top">
+                        <i class="fas fa-siren badge-icon"></i>
+                        <span class="card-label">Brief-Alpha</span>
+                    </div>
+                    <h3 data-i18n="investigation.incidentBriefing.title">Incident Briefing Studio</h3>
+                    <p data-i18n="investigation.incidentBriefing.description">Generate official reports, share caution-tape advisories, and preload mentor guidance for student awareness drills.</p>
+                    <ul>
+                        <li><i class="fas fa-bullhorn"></i> <span data-i18n="investigation.incidentBriefing.features.0">Alert templates</span></li>
+                        <li><i class="fas fa-users"></i> <span data-i18n="investigation.incidentBriefing.features.1">Cadet briefing packs</span></li>
+                        <li><i class="fas fa-route"></i> <span data-i18n="investigation.incidentBriefing.features.2">Response playbooks</span></li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- Dashboard Section -->
+        <section id="dashboard" class="content-section active">
+            <div class="section-header">
+                <h1 data-i18n="dashboard.title">Security Command Center</h1>
+                <p data-i18n="dashboard.subtitle">Real-time threat monitoring and AI-driven security analytics</p>
+                <div class="section-actions">
+                    <button id="auto-refresh-toggle" class="btn btn-secondary btn-sm" aria-pressed="false" title="Toggle auto refresh (every 2 minutes)">
+                        <i class="fas fa-sync-alt"></i>
+                        <span data-i18n="dashboard.autoRefresh">Auto Refresh: Off</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Security Status Overview -->
+            <div class="security-overview">
+                <div class="status-card primary">
+                    <div class="status-icon">
+                        <i class="fas fa-shield-check"></i>
+                        <div class="status-glow"></div>
+                    </div>
+                    <div class="status-content">
+                        <h3 data-i18n="dashboard.systemStatus">System Status</h3>
+                        <div class="status-value">
+                            <span class="value-number">98.7%</span>
+                            <span class="value-label" data-i18n="dashboard.secure">Secure</span>
+                        </div>
+                        <div class="status-indicator">
+                            <div class="indicator-dot active"></div>
+                            <span data-i18n="dashboard.allSystemsOperational">All systems operational</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="status-card">
+                    <div class="status-icon">
+                        <i class="fas fa-bug"></i>
+                    </div>
+                    <div class="status-content">
+                        <h3 data-i18n="dashboard.threatsBlocked">Threats Blocked</h3>
+                        <div class="status-value">
+                            <span class="value-number">28</span>
+                            <span class="value-label" data-i18n="dashboard.today">Today</span>
+                        </div>
+                        <div class="trend-indicator positive">
+                            <i class="fas fa-arrow-up"></i>
+                            <span>+12% <span data-i18n="dashboard.fromYesterday">from yesterday</span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="status-card">
+                    <div class="status-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="status-content">
+                        <h3 data-i18n="dashboard.teamTraining">Team Training</h3>
+                        <div class="status-value">
+                            <span class="value-number">87%</span>
+                            <span class="value-label" data-i18n="dashboard.complete">Complete</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 87%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="status-card">
+                    <div class="status-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="status-content">
+                        <h3 data-i18n="dashboard.responseTime">Response Time</h3>
+                        <div class="status-value">
+                            <span class="value-number">2.3s</span>
+                            <span class="value-label" data-i18n="dashboard.average">Average</span>
+                        </div>
+                        <div class="trend-indicator positive">
+                            <i class="fas fa-arrow-down"></i>
+                            <span>-0.5s <span data-i18n="dashboard.improvement">improvement</span></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI Security Analytics -->
+            <div class="analytics-grid">
+                <div class="analytics-card main">
+                    <div class="card-header">
+                        <h3 data-i18n="dashboard.aiSecurityScore">AI Security Score</h3>
+                        <div class="ai-indicator">
+                            <i class="fas fa-brain"></i>
+                            <span data-i18n="dashboard.aiPowered">AI Powered</span>
+                        </div>
+                    </div>
+                    <div class="security-gauge">
+                        <div class="gauge-container">
+                            <div class="gauge-circle">
+                                <div class="gauge-fill" data-score="87"></div>
+                                <div class="gauge-center">
+                                    <span class="gauge-score">87</span>
+                                    <span class="gauge-label" data-i18n="dashboard.securityScore">Security Score</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="gauge-details">
+                            <div class="detail-item">
+                                <span class="detail-label" data-i18n="dashboard.threatLevel">Threat Level</span>
+                                <span class="detail-value low" data-i18n="dashboard.low">Low</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label" data-i18n="dashboard.riskAssessment">Risk Assessment</span>
+                                <span class="detail-value" data-i18n="dashboard.minimal">Minimal</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="analytics-card">
+                    <div class="card-header">
+                        <h3 data-i18n="dashboard.realtimeThreats">Real-time Threats</h3>
+                        <div class="live-indicator">
+                            <div class="pulse-dot"></div>
+                            <span data-i18n="dashboard.live">Live</span>
+                        </div>
+                    </div>
+                    <div class="threat-feed">
+                        <div class="threat-item">
+                            <div class="threat-icon">
+                                <i class="fas fa-exclamation-triangle"></i>
+                            </div>
+                            <div class="threat-content">
+                                <span class="threat-type" data-i18n="dashboard.phishingAttempt">Phishing Attempt</span>
+                                <span class="threat-time">2 <span data-i18n="dashboard.minAgo">min ago</span></span>
+                            </div>
+                            <div class="threat-status blocked" data-i18n="dashboard.blocked">Blocked</div>
+                        </div>
+                        <div class="threat-item">
+                            <div class="threat-icon">
+                                <i class="fas fa-bug"></i>
+                            </div>
+                            <div class="threat-content">
+                                <span class="threat-type" data-i18n="dashboard.malwareDetection">Malware Detection</span>
+                                <span class="threat-time">5 <span data-i18n="dashboard.minAgo">min ago</span></span>
+                            </div>
+                            <div class="threat-status blocked" data-i18n="dashboard.blocked">Blocked</div>
+                        </div>
+                        <div class="threat-item">
+                            <div class="threat-icon">
+                                <i class="fas fa-user-secret"></i>
+                            </div>
+                            <div class="threat-content">
+                                <span class="threat-type" data-i18n="dashboard.suspiciousLogin">Suspicious Login</span>
+                                <span class="threat-time">8 <span data-i18n="dashboard.minAgo">min ago</span></span>
+                            </div>
+                            <div class="threat-status investigating" data-i18n="dashboard.investigating">Investigating</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="analytics-card">
+                    <div class="card-header">
+                        <h3 data-i18n="dashboard.networkActivity">Network Activity</h3>
+                        <div class="activity-indicator">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                    </div>
+                    <div class="network-chart">
+                        <canvas id="network-activity-chart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Metrics Grid (Stat Cards) -->
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <div class="metric-icon">
+                        <i class="fas fa-shield-virus"></i>
+                    </div>
+                    <div class="metric-content">
+                        <h3>196</h3>
+                        <p data-i18n="dashboard.threatsBlockedWeek">Threats Blocked</p>
+                        <span class="metric-change positive" data-i18n="dashboard.thisWeek">this week</span>
+                    </div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-icon">
+                        <i class="fas fa-fish"></i>
+                    </div>
+                    <div class="metric-content">
+                        <h3>23</h3>
+                        <p data-i18n="dashboard.phishingAttempts">Phishing Attempts</p>
+                        <span class="metric-change negative" data-i18n="dashboard.monthToDate">month to date</span>
+                    </div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="metric-content">
+                        <h3>60%</h3>
+                        <p data-i18n="dashboard.trainingCompleted">Training Completed</p>
+                        <span class="metric-change positive" data-i18n="dashboard.completionRate">completion rate</span>
+                    </div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-icon">
+                        <i class="fas fa-exclamation-triangle"></i>
+                    </div>
+                    <div class="metric-content">
+                        <h3>2</h3>
+                        <p data-i18n="dashboard.incidentsReported">Incidents Reported</p>
+                        <span class="metric-change neutral" data-i18n="dashboard.last30Days">last 30 days</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Phishing Attempts Line Chart -->
+            <div class="chart-card">
+                <h3 data-i18n="dashboard.phishingAttemptsOverTime">Phishing Attempts Over Time</h3>
+                <canvas id="phishing-trend"></canvas>
+            </div>
+
+            <!-- Recent Alerts Table -->
+            <div class="alerts-section">
+                <h2 data-i18n="dashboard.recentSecurityAlerts">Recent Security Alerts</h2>
+                <div class="table-responsive">
+                    <table class="alerts-table">
+                        <thead>
+                            <tr>
+                                <th data-i18n="dashboard.date">Date</th>
+                                <th data-i18n="dashboard.type">Type</th>
+                                <th data-i18n="dashboard.status">Status</th>
+                                <th data-i18n="dashboard.action">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>2025-10-14</td>
+                                <td data-i18n="dashboard.phishingEmail">Phishing Email</td>
+                                <td><span class="status-badge high" data-i18n="dashboard.high">High</span></td>
+                                <td><button class="btn btn-sm btn-primary" data-i18n="dashboard.review">Review</button></td>
+                            </tr>
+                            <tr>
+                                <td>2025-10-13</td>
+                                <td data-i18n="dashboard.loginAttempt">Login Attempt</td>
+                                <td><span class="status-badge medium" data-i18n="dashboard.medium">Medium</span></td>
+                                <td><button class="btn btn-sm btn-primary" data-i18n="dashboard.investigate">Investigate</button></td>
+                            </tr>
+                            <tr>
+                                <td>2025-10-12</td>
+                                <td data-i18n="dashboard.malwareAlert">Malware Alert</td>
+                                <td><span class="status-badge low" data-i18n="dashboard.low">Low</span></td>
+                                <td><button class="btn btn-sm btn-primary" data-i18n="dashboard.view">View</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cyber Tips Footer for Dashboard -->
+        <footer class="cyber-tips" data-context="dashboard">
+            <div class="tips-card">
+                <div class="tips-header">
+                    <i class="fas fa-lightbulb"></i>
+                    <span data-i18n="common.cyberTips">Cyber Tips</span>
+                </div>
+                <div class="tips-content" id="tips-dashboard"></div>
+            </div>
+        </footer>
+
+        <!-- Phishing Detection Section -->
+        <section id="phishing" class="content-section">
+            <div class="section-header">
+                <h1 data-i18n="phishing.title">Phishing Detection</h1>
+                <p data-i18n="phishing.subtitle">Analyze emails and URLs for potential phishing threats</p>
+            </div>
+
+            <div class="phishing-tools">
+                <div class="tool-card">
+                    <h3><i class="fas fa-envelope"></i> <span data-i18n="phishing.emailAnalysis">Email Analysis</span></h3>
+                    <form id="email-analysis-form" class="analysis-form">
+                        <div class="form-group">
+                            <label for="email-sender" data-i18n="phishing.senderEmail">Sender Email</label>
+                            <input type="email" id="email-sender" data-i18n-placeholder="phishing.senderEmailPlaceholder" placeholder="sender@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email-subject" data-i18n="phishing.subject">Subject</label>
+                            <input type="text" id="email-subject" data-i18n-placeholder="phishing.subjectPlaceholder" placeholder="Email subject line" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email-body" data-i18n="phishing.emailBody">Email Body</label>
+                            <textarea id="email-body" rows="6" data-i18n-placeholder="phishing.emailBodyPlaceholder" placeholder="Paste the email content here..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-search"></i> <span data-i18n="phishing.analyzeEmail">Analyze Email</span>
+                        </button>
+                    </form>
+                </div>
+
+                <div class="tool-card">
+                    <h3><i class="fas fa-link"></i> <span data-i18n="phishing.urlAnalysis">URL Analysis</span></h3>
+                    <form id="url-analysis-form" class="analysis-form">
+                        <div class="form-group">
+                            <label for="url-input" data-i18n="phishing.suspiciousUrl">Suspicious URL</label>
+                            <input type="url" id="url-input" data-i18n-placeholder="phishing.urlPlaceholder" placeholder="https://suspicious-website.com" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-search"></i> <span data-i18n="phishing.analyzeUrl">Analyze URL</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div id="analysis-results" class="analysis-results" style="display: none;">
+                <h3 data-i18n="phishing.analysisResults">Analysis Results</h3>
+                <div class="result-card">
+                    <div class="result-header">
+                        <span class="risk-level" id="risk-level">MEDIUM</span>
+                        <span class="confidence" id="confidence">85% <span data-i18n="phishing.confidence">Confidence</span></span>
+                    </div>
+                    <div class="result-content">
+                        <div class="result-summary">
+                            <p id="result-summary">This email shows signs of potential phishing activity.</p>
+                        </div>
+                        <div class="threats-list">
+                            <h4 data-i18n="phishing.detectedThreats">Detected Threats:</h4>
+                            <ul id="threats-list">
+                                <li>Urgent language detected</li>
+                                <li>Suspicious sender domain</li>
+                            </ul>
+                        </div>
+                        <div class="recommendations">
+                            <h4 data-i18n="phishing.recommendations">Recommendations:</h4>
+                            <ul id="recommendations-list">
+                                <li>Do not click any links in this email</li>
+                                <li>Report this email to IT security</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Training Section -->
+        <section id="training" class="content-section">
+            <div class="section-header">
+                <h1 data-i18n="training.title">Security Training</h1>
+                <p data-i18n="training.subtitle">Enhance your team's cybersecurity awareness</p>
+            </div>
+
+            <!-- Training Progress Banner -->
+            <div class="training-banner">
+                <div class="progress-info">
+                    <div class="progress-stats">
+                        <span class="progress-text"><span data-i18n="training.yourTrainingProgress">Your Training Progress:</span> <strong>60%</strong></span>
+                        <span class="badges-text"><span data-i18n="training.badgesEarned">Badges Earned:</span> <strong>2</strong></span>
+                    </div>
+                    <div class="motivational-message">
+                        <i class="fas fa-trophy"></i>
+                        <span data-i18n="training.motivationalMessage">You're 1 step away from completing Level 1!</span>
+                    </div>
+                </div>
+                <div class="overall-progress-bar">
+                    <div class="overall-progress-fill" style="width: 60%"></div>
+                </div>
+            </div>
+
+            <div class="training-modules">
+                <div class="module-card" data-module="phishing-awareness">
+                    <div class="module-header">
+                        <h3 data-i18n="training.phishingAwareness.title">Phishing Awareness</h3>
+                        <span class="module-duration" data-i18n="training.phishingAwareness.duration">15 min</span>
+                    </div>
+                    <div class="module-content">
+                        <p data-i18n="training.phishingAwareness.description">Learn to identify and avoid phishing attacks through real-world examples</p>
+                        <div class="module-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 0%"></div>
+                            </div>
+                            <span class="progress-text" data-i18n="training.phishingAwareness.notStarted">Not Started</span>
+                        </div>
+                    </div>
+                    <div class="module-actions">
+                        <button class="btn btn-primary" onclick="startTraining('phishing-awareness')">
+                            <span data-i18n="training.phishingAwareness.startTraining">Start Training</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="module-card" data-module="password-security">
+                    <div class="module-header">
+                        <h3 data-i18n="training.passwordSecurity.title">Password Security</h3>
+                        <span class="module-duration" data-i18n="training.passwordSecurity.duration">10 min</span>
+                    </div>
+                    <div class="module-content">
+                        <p data-i18n="training.passwordSecurity.description">Master password creation and management best practices</p>
+                        <div class="module-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 50%"></div>
+                            </div>
+                            <span class="progress-text" data-i18n="training.phishingAwareness.inProgress">In Progress</span>
+                        </div>
+                    </div>
+                    <div class="module-actions">
+                        <button class="btn btn-primary" onclick="startTraining('password-security')">
+                            <span data-i18n="training.phishingAwareness.continueTraining">Continue Training</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="module-card" data-module="social-engineering">
+                    <div class="module-header">
+                        <h3 data-i18n="training.socialEngineering.title">Social Engineering</h3>
+                        <span class="module-duration" data-i18n="training.socialEngineering.duration">20 min</span>
+                    </div>
+                    <div class="module-content">
+                        <p data-i18n="training.socialEngineering.description">Recognize and defend against social engineering attacks</p>
+                        <div class="module-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 100%"></div>
+                            </div>
+                            <span class="progress-text" data-i18n="training.phishingAwareness.completed">Completed</span>
+                        </div>
+                    </div>
+                    <div class="module-actions">
+                        <button class="btn btn-secondary" onclick="retakeTraining('social-engineering')">
+                            <span data-i18n="training.phishingAwareness.retakeTraining">Retake Training</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="module-card" data-module="data-protection">
+                    <div class="module-header">
+                        <h3 data-i18n="training.dataProtection.title">Data Protection</h3>
+                        <span class="module-duration" data-i18n="training.dataProtection.duration">15 min</span>
+                    </div>
+                    <div class="module-content">
+                        <p data-i18n="training.dataProtection.description">Understand how to protect sensitive data and maintain privacy</p>
+                        <div class="module-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 100%"></div>
+                            </div>
+                            <span class="progress-text" data-i18n="training.phishingAwareness.completed">Completed</span>
+                        </div>
+                    </div>
+                    <div class="module-actions">
+                        <button class="btn btn-secondary" onclick="retakeTraining('data-protection')">
+                            <span data-i18n="training.phishingAwareness.retakeTraining">Retake Training</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Training Modal -->
+            <div id="training-modal" class="modal" style="display: none;">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2 id="modal-title" data-i18n="training.trainingModule">Training Module</h2>
+                        <button class="modal-close" onclick="closeTrainingModal()">&times;</button>
+                    </div>
+                    <div class="modal-body">
+                        <div id="training-content">
+                            <!-- Training content will be loaded here -->
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button class="btn btn-secondary" onclick="closeTrainingModal()" data-i18n="training.close">Close</button>
+                        <button class="btn btn-primary" id="next-btn" onclick="nextTrainingStep()" data-i18n="training.next">Next</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- AI Assistant Section -->
+        <section id="chatbot" class="content-section">
+            <div class="section-header">
+                <h1 data-i18n="chatbot.title">AI Security Assistant</h1>
+                <p data-i18n="chatbot.subtitle">Intelligent threat analysis and real-time security guidance</p>
+            </div>
+
+            <div class="ai-assistant-container">
+                <div class="assistant-header">
+                    <div class="assistant-avatar">
+                        <div class="avatar-glow"></div>
+                        <i class="fas fa-robot"></i>
+                        <div class="ai-pulse"></div>
+                    </div>
+                    <div class="assistant-info">
+                        <h3 data-i18n="chatbot.assistantName">CyberAI Assistant</h3>
+                        <div class="assistant-status">
+                            <div class="status-dot active"></div>
+                            <span data-i18n="chatbot.onlineReady">Online & Ready</span>
+                        </div>
+                        <div class="ai-capabilities">
+                            <span class="capability" data-i18n="chatbot.capabilities.threatAnalysis">Threat Analysis</span>
+                            <span class="capability" data-i18n="chatbot.capabilities.securityGuidance">Security Guidance</span>
+                            <span class="capability" data-i18n="chatbot.capabilities.realtimeMonitoring">Real-time Monitoring</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chat-interface">
+                    <div class="chat-messages" id="chatbot-messages">
+                        <div class="message bot-message">
+                            <div class="message-avatar">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <div class="message-content">
+                                <div class="message-header">
+                                    <span class="sender">CyberAI</span>
+                                    <span class="timestamp" data-i18n="common.justNow">Just now</span>
+                                </div>
+                                <p data-i18n="chatbot.greeting">Hello! I'm your AI-powered cybersecurity assistant. I can help you with threat analysis, security best practices, and real-time monitoring. How can I assist you today?</p>
+                                <div class="message-actions">
+                                    <button class="action-btn" onclick="askQuestion('threat-analysis')">
+                                        <i class="fas fa-search"></i> <span data-i18n="chatbot.analyzeThreats">Analyze Threats</span>
+                                    </button>
+                                    <button class="action-btn" onclick="askQuestion('security-scan')">
+                                        <i class="fas fa-shield-alt"></i> <span data-i18n="chatbot.securityScan">Security Scan</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="quick-actions">
+                        <button class="quick-action-btn" onclick="askQuestion('phishing')">
+                            <i class="fas fa-fish"></i>
+                            <span data-i18n="chatbot.phishingDetection">Phishing Detection</span>
+                        </button>
+                        <button class="quick-action-btn" onclick="askQuestion('passwords')">
+                            <i class="fas fa-key"></i>
+                            <span data-i18n="chatbot.passwordSecurity">Password Security</span>
+                        </button>
+                        <button class="quick-action-btn" onclick="askQuestion('malware')">
+                            <i class="fas fa-bug"></i>
+                            <span data-i18n="chatbot.malwareProtection">Malware Protection</span>
+                        </button>
+                        <button class="quick-action-btn" onclick="askQuestion('report')">
+                            <i class="fas fa-exclamation-triangle"></i>
+                            <span data-i18n="chatbot.reportIncident">Report Incident</span>
+                        </button>
+                    </div>
+
+                    <div class="chat-input">
+                        <div class="input-container">
+                            <div class="input-wrapper">
+                                <input type="text" id="chat-input" data-i18n-placeholder="chatbot.placeholder" placeholder="Ask me about cybersecurity threats, best practices, or request a security analysis...">
+                                <button id="send-btn" onclick="sendMessage()">
+                                    <i class="fas fa-paper-plane"></i>
+                                </button>
+                            </div>
+                            <div class="input-suggestions">
+                                <span class="suggestion" onclick="setInput('How can I improve my password security?')" data-i18n="chatbot.suggestions.passwordSecurity">Password security tips</span>
+                                <span class="suggestion" onclick="setInput('Analyze my network for vulnerabilities')" data-i18n="chatbot.suggestions.networkAnalysis">Network analysis</span>
+                                <span class="suggestion" onclick="setInput('What are the latest phishing techniques?')" data-i18n="chatbot.suggestions.latestThreats">Latest threats</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Report Issue Modal -->
+            <div id="report-modal" class="modal" style="display: none;">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2 data-i18n="chatbot.reportModal.title">Report Security Issue</h2>
+                        <button class="modal-close" onclick="closeReportModal()">&times;</button>
+                    </div>
+                    <div class="modal-body">
+                        <form id="report-form">
+                            <div class="form-group">
+                                <label for="issue-type" data-i18n="chatbot.reportModal.issueType">Issue Type</label>
+                                <select id="issue-type" required>
+                                    <option value="" data-i18n="chatbot.reportModal.selectIssueType">Select issue type</option>
+                                    <option value="phishing" data-i18n="chatbot.reportModal.phishingEmail">Phishing Email</option>
+                                    <option value="malware" data-i18n="chatbot.reportModal.malware">Malware/Suspicious File</option>
+                                    <option value="unauthorized-access" data-i18n="chatbot.reportModal.unauthorizedAccess">Unauthorized Access</option>
+                                    <option value="data-breach" data-i18n="chatbot.reportModal.dataBreach">Data Breach</option>
+                                    <option value="other" data-i18n="chatbot.reportModal.other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="issue-description" data-i18n="chatbot.reportModal.description">Description</label>
+                                <textarea id="issue-description" rows="4" data-i18n-placeholder="chatbot.reportModal.describeIssue" placeholder="Describe the security issue in detail..." required></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="urgency" data-i18n="chatbot.reportModal.urgency">Urgency Level</label>
+                                <select id="urgency" required>
+                                    <option value="" data-i18n="chatbot.reportModal.selectUrgency">Select urgency</option>
+                                    <option value="low" data-i18n="chatbot.reportModal.low">Low</option>
+                                    <option value="medium" data-i18n="chatbot.reportModal.medium">Medium</option>
+                                    <option value="high" data-i18n="chatbot.reportModal.high">High</option>
+                                    <option value="critical" data-i18n="chatbot.reportModal.critical">Critical</option>
+                                </select>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="modal-footer">
+                        <button class="btn btn-secondary" onclick="closeReportModal()" data-i18n="chatbot.reportModal.cancel">Cancel</button>
+                        <button class="btn btn-primary" onclick="submitReport()" data-i18n="chatbot.reportModal.submitReport">Submit Report</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Awareness Campaign Integration Section -->
+        <section id="campaigns" class="content-section">
+            <div class="section-header">
+                <h1 data-i18n="campaigns.title">Awareness Campaign Integration</h1>
+                <p data-i18n="campaigns.subtitle">Generate QR codes and referral links to spread cyber safety awareness in your community</p>
+            </div>
+
+            <!-- Campaign Caution Banner -->
+            <div class="campaign-caution-banner">
+                <div class="caution-stripes" aria-hidden="true"></div>
+                <div class="campaign-badge">
+                    <i class="fas fa-shield-alt"></i>
+                    <span data-i18n="campaigns.badge">Official Campaign Portal</span>
+                </div>
+                <p data-i18n="campaigns.cautionMessage">Share responsibly. All campaign materials are monitored by the Cyber Police Task Force.</p>
+            </div>
+
+            <!-- Campaign Participation Card -->
+            <div class="campaign-participation-card">
+                <div class="participation-header">
+                    <div class="participation-icon">
+                        <i class="fas fa-users"></i>
+                        <div class="icon-glow"></div>
+                    </div>
+                    <div class="participation-info">
+                        <h2 data-i18n="campaigns.participationTitle">Campaign Participation</h2>
+                        <p data-i18n="campaigns.participationDescription">Join the mission to spread cyber safety awareness. Generate QR codes and referral links to share with your community.</p>
+                    </div>
+                </div>
+
+                <!-- QR Codes Section -->
+                <div class="qr-codes-section">
+                    <h3 data-i18n="campaigns.qrCodesTitle">
+                        <i class="fas fa-qrcode"></i> QR Codes
+                    </h3>
+                    <p class="section-description" data-i18n="campaigns.qrCodesDescription">Generate QR codes for quick sharing and easy access to cyber safety resources.</p>
+                    
+                    <div class="qr-codes-grid">
+                        <!-- Share Website QR Code -->
+                        <div class="qr-code-card">
+                            <div class="qr-card-header">
+                                <i class="fas fa-share-alt"></i>
+                                <h4 data-i18n="campaigns.shareWebsite">Share Website</h4>
+                            </div>
+                            <div class="qr-code-container" id="qr-share-website">
+                                <canvas id="qr-canvas-share"></canvas>
+                            </div>
+                            <div class="qr-actions">
+                                <button class="btn btn-primary btn-sm" onclick="downloadQRCode('qr-canvas-share', 'share-website-qr')">
+                                    <i class="fas fa-download"></i>
+                                    <span data-i18n="campaigns.download">Download</span>
+                                </button>
+                                <button class="btn btn-secondary btn-sm" onclick="copyQRData('share-website')">
+                                    <i class="fas fa-copy"></i>
+                                    <span data-i18n="campaigns.copyLink">Copy Link</span>
+                                </button>
+                            </div>
+                            <p class="qr-description" data-i18n="campaigns.shareWebsiteDesc">Scan to share this cyber safety portal with others</p>
+                        </div>
+
+                        <!-- Join Campaign QR Code -->
+                        <div class="qr-code-card">
+                            <div class="qr-card-header">
+                                <i class="fas fa-user-plus"></i>
+                                <h4 data-i18n="campaigns.joinCampaign">Join Campaign</h4>
+                            </div>
+                            <div class="qr-code-container" id="qr-join-campaign">
+                                <canvas id="qr-canvas-join"></canvas>
+                            </div>
+                            <div class="qr-actions">
+                                <button class="btn btn-primary btn-sm" onclick="downloadQRCode('qr-canvas-join', 'join-campaign-qr')">
+                                    <i class="fas fa-download"></i>
+                                    <span data-i18n="campaigns.download">Download</span>
+                                </button>
+                                <button class="btn btn-secondary btn-sm" onclick="copyQRData('join-campaign')">
+                                    <i class="fas fa-copy"></i>
+                                    <span data-i18n="campaigns.copyLink">Copy Link</span>
+                                </button>
+                            </div>
+                            <p class="qr-description" data-i18n="campaigns.joinCampaignDesc">Scan to join our cyber safety awareness campaign</p>
+                        </div>
+
+                        <!-- Cyber Safety Resources QR Code -->
+                        <div class="qr-code-card">
+                            <div class="qr-card-header">
+                                <i class="fas fa-book"></i>
+                                <h4 data-i18n="campaigns.cyberResources">Cyber Safety Resources</h4>
+                            </div>
+                            <div class="qr-code-container" id="qr-resources">
+                                <canvas id="qr-canvas-resources"></canvas>
+                            </div>
+                            <div class="qr-actions">
+                                <button class="btn btn-primary btn-sm" onclick="downloadQRCode('qr-canvas-resources', 'cyber-resources-qr')">
+                                    <i class="fas fa-download"></i>
+                                    <span data-i18n="campaigns.download">Download</span>
+                                </button>
+                                <button class="btn btn-secondary btn-sm" onclick="copyQRData('resources')">
+                                    <i class="fas fa-copy"></i>
+                                    <span data-i18n="campaigns.copyLink">Copy Link</span>
+                                </button>
+                            </div>
+                            <p class="qr-description" data-i18n="campaigns.resourcesDesc">Scan to access cyber safety resources and training materials</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Referral Links Section -->
+                <div class="referral-links-section">
+                    <h3 data-i18n="campaigns.referralLinksTitle">
+                        <i class="fas fa-link"></i> Referral Links
+                    </h3>
+                    <p class="section-description" data-i18n="campaigns.referralLinksDescription">Create unique referral links to track community participation and encourage sharing.</p>
+                    
+                    <div class="referral-generator">
+                        <div class="referral-form">
+                            <div class="form-group">
+                                <label for="referral-name" data-i18n="campaigns.referralName">Your Name / Organization</label>
+                                <input type="text" id="referral-name" data-i18n-placeholder="campaigns.referralNamePlaceholder" placeholder="Enter your name or organization" />
+                            </div>
+                            <button class="btn btn-primary" onclick="generateReferralLink()">
+                                <i class="fas fa-magic"></i>
+                                <span data-i18n="campaigns.generateLink">Generate Referral Link</span>
+                            </button>
+                        </div>
+
+                        <div id="referral-result" class="referral-result" style="display: none;">
+                            <div class="referral-link-display">
+                                <div class="link-badge">
+                                    <i class="fas fa-badge-check"></i>
+                                    <span data-i18n="campaigns.yourReferralLink">Your Referral Link</span>
+                                </div>
+                                <div class="link-container">
+                                    <input type="text" id="generated-referral-link" readonly class="referral-link-input" />
+                                    <button class="btn btn-primary btn-sm" onclick="copyReferralLink()">
+                                        <i class="fas fa-copy"></i>
+                                        <span data-i18n="campaigns.copy">Copy</span>
+                                    </button>
+                                </div>
+                                <div class="referral-stats">
+                                    <div class="stat-item">
+                                        <i class="fas fa-eye"></i>
+                                        <span data-i18n="campaigns.clicks">Clicks:</span>
+                                        <strong id="referral-clicks">0</strong>
+                                    </div>
+                                    <div class="stat-item">
+                                        <i class="fas fa-users"></i>
+                                        <span data-i18n="campaigns.referrals">Referrals:</span>
+                                        <strong id="referral-count">0</strong>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Campaign Stats -->
+                <div class="campaign-stats">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-qrcode"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3 id="total-qr-scans">0</h3>
+                            <p data-i18n="campaigns.totalQRScans">Total QR Scans</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-link"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3 id="total-referrals">0</h3>
+                            <p data-i18n="campaigns.totalReferrals">Total Referrals</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-share-alt"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3 id="total-shares">0</h3>
+                            <p data-i18n="campaigns.totalShares">Total Shares</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3 id="active-participants">0</h3>
+                            <p data-i18n="campaigns.activeParticipants">Active Participants</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Digital Detective Gameplay Section -->
+        <section id="gameplay" class="content-section">
+            <div class="section-header">
+                <h1 data-i18n="gameplay.title">Digital Detective Mission Center</h1>
+                <p data-i18n="gameplay.subtitle">Solve cyber crimes, gather evidence, and protect the digital realm as a Cyber Defender</p>
+            </div>
+
+            <!-- Player Profile & Rank Display -->
+            <div class="detective-profile">
+                <div class="profile-card">
+                    <div class="profile-header">
+                        <div class="rank-badge-large">
+                            <i class="fas fa-shield-alt"></i>
+                            <div class="rank-glow"></div>
+                        </div>
+                        <div class="profile-info">
+                            <h2 data-i18n="gameplay.yourRank">Your Rank</h2>
+                            <div class="rank-display">
+                                <span class="current-rank" id="current-rank" data-i18n="gameplay.ranks.cadet">Cadet</span>
+                                <div class="rank-progress">
+                                    <div class="rank-progress-bar">
+                                        <div class="rank-progress-fill" id="rank-progress-fill" style="width: 25%"></div>
+                                    </div>
+                                    <span class="rank-next" data-i18n="gameplay.nextRank">Next: Officer</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="profile-stats">
+                        <div class="stat-item">
+                            <i class="fas fa-trophy"></i>
+                            <div>
+                                <strong id="total-badges">0</strong>
+                                <span data-i18n="gameplay.badges">Badges</span>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <strong id="missions-completed">0</strong>
+                                <span data-i18n="gameplay.missionsCompleted">Missions</span>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-star"></i>
+                            <div>
+                                <strong id="total-points">0</strong>
+                                <span data-i18n="gameplay.points">Points</span>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-fire"></i>
+                            <div>
+                                <strong id="streak-days">0</strong>
+                                <span data-i18n="gameplay.dayStreak">Day Streak</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Badges Collection -->
+                <div class="badges-collection">
+                    <h3 data-i18n="gameplay.badgesCollection">Badges Collection</h3>
+                    <div class="badges-grid" id="badges-grid">
+                        <!-- Badges will be dynamically generated -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Active Missions -->
+            <div class="missions-section">
+                <div class="section-title-bar">
+                    <h2 data-i18n="gameplay.activeMissions">
+                        <i class="fas fa-briefcase"></i> Active Missions
+                    </h2>
+                    <div class="mission-alert">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <span data-i18n="gameplay.newCaseAvailable">New case available!</span>
+                    </div>
+                </div>
+
+                <div class="missions-grid" id="missions-grid">
+                    <!-- Missions will be dynamically generated -->
+                </div>
+            </div>
+
+            <!-- Mission Modal -->
+            <div id="mission-modal" class="modal" style="display: none;">
+                <div class="modal-content mission-modal-content">
+                    <div class="modal-header mission-header">
+                        <div class="case-file-header">
+                            <div class="case-badge">
+                                <i class="fas fa-folder-open"></i>
+                                <span data-i18n="gameplay.caseFile">Case File</span>
+                            </div>
+                            <div class="case-number" id="case-number">CASE-001</div>
+                        </div>
+                        <button class="modal-close" onclick="closeMissionModal()">&times;</button>
+                    </div>
+                    <div class="modal-body mission-body">
+                        <div id="mission-content">
+                            <!-- Mission content will be loaded here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Evidence Collection Modal -->
+            <div id="evidence-modal" class="modal" style="display: none;">
+                <div class="modal-content evidence-modal-content">
+                    <div class="modal-header">
+                        <h2 data-i18n="gameplay.evidenceCollection">Evidence Collection</h2>
+                        <button class="modal-close" onclick="closeEvidenceModal()">&times;</button>
+                    </div>
+                    <div class="modal-body">
+                        <div id="evidence-content" class="evidence-grid">
+                            <!-- Evidence cards will be loaded here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <!-- Loading Overlay -->
+    <div id="loading-overlay" class="loading-overlay" style="display: none;">
+        <div class="loading-spinner">
+            <i class="fas fa-spinner fa-spin"></i>
+            <p data-i18n="common.analyzing">Analyzing...</p>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.7.2/socket.io.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.3/build/qrcode.min.js"></script>
+    <script>
+        // Verify QRCode library is loaded
+        window.addEventListener('load', function() {
+            if (typeof QRCode === 'undefined') {
+                console.error('QRCode library failed to load. Trying alternative CDN...');
+                // Fallback to alternative CDN
+                const script = document.createElement('script');
+                script.src = 'https://unpkg.com/qrcode@1.5.3/build/qrcode.min.js';
+                script.onload = function() {
+                    console.log('QRCode library loaded from fallback CDN');
+                    // Trigger QR code generation if campaigns section is visible
+                    if (typeof generateQRCodesOnSectionShow === 'function') {
+                        setTimeout(generateQRCodesOnSectionShow, 100);
+                    }
+                };
+                document.head.appendChild(script);
+            } else {
+                console.log('QRCode library loaded successfully');
+            }
+        });
+    </script>
+    <script id="data" type="application/json">
+{
+  "en": {
+    "meta": {
+      "title": "CyberNetra – Vigilance Beyond Vision"
+    },
+    "nav": {
+      "logo": "CyberNetra",
+      "dashboard": "Dashboard",
+      "threatDetection": "Threat Detection",
+      "training": "Training",
+      "aiAssistant": "AI Assistant",
+      "campaigns": "Awareness Campaigns",
+      "gameplay": "Digital Detective",
+      "phishingSimulator": "Phishing Simulator"
+    },
+    "hero": {
+      "title": "Police Command Task Force",
+      "subtitle": "Official mission interface for cyber police officers, academy cadets, and digital forensics teams. Run coordinated takedowns, preserve evidence, and broadcast cyber alerts with law-enforcement rigor.",
+      "enterCommand": "Enter Command",
+      "scanEvidence": "Scan Evidence",
+      "casesAnalyzed": "Cases Analyzed",
+      "evidenceLogged": "Evidence Logged",
+      "averageResponse": "Average Response"
+    },
+    "caution": {
+      "tapeText": "CYBER ALERT — DO NOT SHARE DATA — DIGITAL CRIME SCENE — SECURE CHANNELS ONLY",
+      "tape": "CYBER ALERT — DO NOT SHARE DATA — DIGITAL CRIME SCENE — SECURE CHANNELS ONLY",
+      "message": "Active Investigation: All transmissions monitored by the Police Cyber Crime Unit."
+    },
+    "missionPillars": {
+      "badge": "Cyber Police Directive 07",
+      "title": "Mission Pillars",
+      "description": "Each division keeps our cadets sharp—combining law enforcement discipline, cybersecurity expertise, and student-friendly storytelling to make every lesson feel like an official operation.",
+      "digitalPatrols": {
+        "title": "Digital Patrols",
+        "description": "Live dashboards visualize campus-wide alerts, flag anomalies, and replay incident footage to reinforce smarter decisions.",
+        "features": [
+          "Adaptive alert levels",
+          "Geo-tagged incidents",
+          "Threat playback timelines"
+        ]
+      },
+      "forensicsLab": {
+        "title": "Forensics Lab",
+        "description": "Students dissect phishing samples, decrypt metadata, and compare evidence with real-world police case files.",
+        "features": [
+          "Packet capture stories",
+          "Artifact heatmaps",
+          "Case dossier exports"
+        ]
+      },
+      "cadetAcademy": {
+        "title": "Cadet Academy",
+        "description": "Level-based training routes gamify awareness, awarding badges for precision, teamwork, and mission readiness.",
+        "features": [
+          "Scenario-based quizzes",
+          "Badge & ribbon system",
+          "Mentor feedback loops"
+        ]
+      },
+      "incidentDesk": {
+        "title": "Incident Desk",
+        "description": "Rapid triage templates guide students through escalation scripts, evidence uploads, and communication drills.",
+        "features": [
+          "One-click escalation",
+          "Secure evidence vault",
+          "Ready-to-send briefings"
+        ]
+      },
+      "ribbon": {
+        "cadetFocus": "Cadet Focus",
+        "cadetFocusValue": "Middle & High School",
+        "missionTempo": "Mission Tempo",
+        "missionTempoValue": "24/7 Monitoring",
+        "secureNodes": "Secure Nodes",
+        "secureNodesValue": "56 Smart Campuses",
+        "leadAgency": "Lead Agency",
+        "leadAgencyValue": "Cyber Police Alliance"
+      }
+    },
+    "investigation": {
+      "title": "Investigation Control Deck",
+      "subtitle": "Deploy shield-grade modules built for cyber police investigators, digital forensics examiners, and campus response chiefs.",
+      "threatSurveillance": {
+        "title": "Threat Surveillance Desk",
+        "description": "Cross-reference campus telemetry with law-enforcement intel feeds, broadcast alerts, and trigger blue-siren lockdowns.",
+        "features": [
+          "Shield-ready dashboards",
+          "Live patrol modes",
+          "AI escalation tips"
+        ]
+      },
+      "evidenceChain": {
+        "title": "Evidence & Chain of Custody",
+        "description": "Secure locker for packet captures, device dumps, and student reports with audit trails designed for court-ready cases.",
+        "features": [
+          "Tamper-proof lockers",
+          "Custody manifests",
+          "Rapid export packs"
+        ]
+      },
+      "incidentBriefing": {
+        "title": "Incident Briefing Studio",
+        "description": "Generate official reports, share caution-tape advisories, and preload mentor guidance for student awareness drills.",
+        "features": [
+          "Alert templates",
+          "Cadet briefing packs",
+          "Response playbooks"
+        ]
+      }
+    },
+    "dashboard": {
+      "title": "Security Command Center",
+      "subtitle": "Real-time threat monitoring and AI-driven security analytics",
+      "autoRefresh": "Auto Refresh: Off",
+      "autoRefreshOn": "Auto Refresh: On",
+      "systemStatus": "System Status",
+      "secure": "Secure",
+      "allSystemsOperational": "All systems operational",
+      "threatsBlocked": "Threats Blocked",
+      "today": "Today",
+      "fromYesterday": "from yesterday",
+      "teamTraining": "Team Training",
+      "complete": "Complete",
+      "responseTime": "Response Time",
+      "average": "Average",
+      "improvement": "improvement",
+      "aiSecurityScore": "AI Security Score",
+      "aiPowered": "AI Powered",
+      "securityScore": "Security Score",
+      "threatLevel": "Threat Level",
+      "low": "Low",
+      "riskAssessment": "Risk Assessment",
+      "minimal": "Minimal",
+      "realtimeThreats": "Real-time Threats",
+      "live": "Live",
+      "phishingAttempt": "Phishing Attempt",
+      "minAgo": "min ago",
+      "blocked": "Blocked",
+      "malwareDetection": "Malware Detection",
+      "suspiciousLogin": "Suspicious Login",
+      "investigating": "Investigating",
+      "networkActivity": "Network Activity",
+      "threatsBlockedWeek": "Threats Blocked",
+      "thisWeek": "this week",
+      "phishingAttempts": "Phishing Attempts",
+      "monthToDate": "month to date",
+      "trainingCompleted": "Training Completed",
+      "completionRate": "completion rate",
+      "incidentsReported": "Incidents Reported",
+      "last30Days": "last 30 days",
+      "phishingAttemptsOverTime": "Phishing Attempts Over Time",
+      "recentSecurityAlerts": "Recent Security Alerts",
+      "date": "Date",
+      "type": "Type",
+      "status": "Status",
+      "action": "Action",
+      "phishingEmail": "Phishing Email",
+      "high": "High",
+      "medium": "Medium",
+      "review": "Review",
+      "loginAttempt": "Login Attempt",
+      "investigate": "Investigate",
+      "malwareAlert": "Malware Alert",
+      "view": "View"
+    },
+    "phishing": {
+      "title": "Phishing Detection",
+      "subtitle": "Analyze emails and URLs for potential phishing threats",
+      "emailAnalysis": "Email Analysis",
+      "senderEmail": "Sender Email",
+      "senderEmailPlaceholder": "sender@example.com",
+      "subject": "Subject",
+      "subjectPlaceholder": "Email subject line",
+      "emailBody": "Email Body",
+      "emailBodyPlaceholder": "Paste the email content here...",
+      "analyzeEmail": "Analyze Email",
+      "urlAnalysis": "URL Analysis",
+      "suspiciousUrl": "Suspicious URL",
+      "urlPlaceholder": "https://suspicious-website.com",
+      "analyzeUrl": "Analyze URL",
+      "analysisResults": "Analysis Results",
+      "confidence": "Confidence",
+      "detectedThreats": "Detected Threats:",
+      "recommendations": "Recommendations:"
+    },
+    "training": {
+      "title": "Security Training",
+      "subtitle": "Enhance your team's cybersecurity awareness",
+      "yourTrainingProgress": "Your Training Progress:",
+      "badgesEarned": "Badges Earned:",
+      "motivationalMessage": "You're 1 step away from completing Level 1!",
+      "trainingModule": "Training Module",
+      "close": "Close",
+      "next": "Next",
+      "phishingAwareness": {
+        "title": "Phishing Awareness",
+        "duration": "15 min",
+        "description": "Learn to identify and avoid phishing attacks through real-world examples",
+        "notStarted": "Not Started",
+        "startTraining": "Start Training",
+        "inProgress": "In Progress",
+        "continueTraining": "Continue Training",
+        "completed": "Completed",
+        "retakeTraining": "Retake Training"
+      },
+      "passwordSecurity": {
+        "title": "Password Security",
+        "duration": "10 min",
+        "description": "Master password creation and management best practices"
+      },
+      "socialEngineering": {
+        "title": "Social Engineering",
+        "duration": "20 min",
+        "description": "Recognize and defend against social engineering attacks"
+      },
+      "dataProtection": {
+        "title": "Data Protection",
+        "duration": "15 min",
+        "description": "Understand how to protect sensitive data and maintain privacy"
+      }
+    },
+    "chatbot": {
+      "title": "AI Security Assistant",
+      "subtitle": "Intelligent threat analysis and real-time security guidance",
+      "assistantName": "CyberAI Assistant",
+      "onlineReady": "Online & Ready",
+      "capabilities": {
+        "threatAnalysis": "Threat Analysis",
+        "securityGuidance": "Security Guidance",
+        "realtimeMonitoring": "Real-time Monitoring"
+      },
+      "greeting": "Hello! I'm your AI-powered cybersecurity assistant. I can help you with threat analysis, security best practices, and real-time monitoring. How can I assist you today?",
+      "analyzeThreats": "Analyze Threats",
+      "securityScan": "Security Scan",
+      "phishingDetection": "Phishing Detection",
+      "passwordSecurity": "Password Security",
+      "malwareProtection": "Malware Protection",
+      "reportIncident": "Report Incident",
+      "placeholder": "Ask me about cybersecurity threats, best practices, or request a security analysis...",
+      "suggestions": {
+        "passwordSecurity": "Password security tips",
+        "networkAnalysis": "Network analysis",
+        "latestThreats": "Latest threats"
+      },
+      "reportModal": {
+        "title": "Report Security Issue",
+        "issueType": "Issue Type",
+        "selectIssueType": "Select issue type",
+        "phishingEmail": "Phishing Email",
+        "malware": "Malware/Suspicious File",
+        "unauthorizedAccess": "Unauthorized Access",
+        "dataBreach": "Data Breach",
+        "other": "Other",
+        "description": "Description",
+        "describeIssue": "Describe the security issue in detail...",
+        "urgency": "Urgency Level",
+        "selectUrgency": "Select urgency",
+        "low": "Low",
+        "medium": "Medium",
+        "high": "High",
+        "critical": "Critical",
+        "cancel": "Cancel",
+        "submitReport": "Submit Report"
+      }
+    },
+    "user": {
+      "demoUser": "Demo User",
+      "online": "Online"
+    },
+    "common": {
+      "cyberTips": "Cyber Tips",
+      "analyzing": "Analyzing...",
+      "justNow": "Just now"
+    },
+    "campaigns": {
+      "title": "Awareness Campaign Integration",
+      "subtitle": "Generate QR codes and referral links to spread cyber safety awareness in your community",
+      "badge": "Official Campaign Portal",
+      "cautionMessage": "Share responsibly. All campaign materials are monitored by the Cyber Police Task Force.",
+      "participationTitle": "Campaign Participation",
+      "participationDescription": "Join the mission to spread cyber safety awareness. Generate QR codes and referral links to share with your community.",
+      "qrCodesTitle": "QR Codes",
+      "qrCodesDescription": "Generate QR codes for quick sharing and easy access to cyber safety resources.",
+      "shareWebsite": "Share Website",
+      "shareWebsiteDesc": "Scan to share this cyber safety portal with others",
+      "joinCampaign": "Join Campaign",
+      "joinCampaignDesc": "Scan to join our cyber safety awareness campaign",
+      "cyberResources": "Cyber Safety Resources",
+      "resourcesDesc": "Scan to access cyber safety resources and training materials",
+      "download": "Download",
+      "copyLink": "Copy Link",
+      "referralLinksTitle": "Referral Links",
+      "referralLinksDescription": "Create unique referral links to track community participation and encourage sharing.",
+      "referralName": "Your Name / Organization",
+      "referralNamePlaceholder": "Enter your name or organization",
+      "generateLink": "Generate Referral Link",
+      "yourReferralLink": "Your Referral Link",
+      "copy": "Copy",
+      "clicks": "Clicks:",
+      "referrals": "Referrals:",
+      "totalQRScans": "Total QR Scans",
+      "totalReferrals": "Total Referrals",
+      "totalShares": "Total Shares",
+      "activeParticipants": "Active Participants"
+    },
+    "gameplay": {
+      "title": "Digital Detective Mission Center",
+      "subtitle": "Solve cyber crimes, gather evidence, and protect the digital realm as a Cyber Defender",
+      "yourRank": "Your Rank",
+      "ranks": {
+        "cadet": "Cadet",
+        "officer": "Officer",
+        "inspector": "Inspector",
+        "commander": "Cyber Commander"
+      },
+      "nextRank": "Next: Officer",
+      "badges": "Badges",
+      "missionsCompleted": "Missions",
+      "points": "Points",
+      "dayStreak": "Day Streak",
+      "badgesCollection": "Badges Collection",
+      "activeMissions": "Active Missions",
+      "newCaseAvailable": "New case available!",
+      "caseFile": "Case File",
+      "evidenceCollection": "Evidence Collection",
+      "close": "Close",
+      "submitMission": "Submit Investigation",
+      "gatherEvidence": "Gather and analyze the following evidence:",
+      "missionTypes": {
+        "phishing": "Phishing",
+        "password": "Password",
+        "data-protection": "Data Protection",
+        "decoding": "Decoding"
+      },
+      "badgeReward": "Badge"
+    }
+  },
+  "od": {
+    "meta": {
+      "title": "ସାଇବରନେତ୍ରା – ଦୃଷ୍ଟିରୁ ଅଧିକ ସତର୍କତା"
+    },
+    "nav": {
+      "logo": "ସାଇବରନେତ୍ରା",
+      "dashboard": "ଡ୍ୟାସବୋର୍ଡ",
+      "threatDetection": "ବିପଦ ସନ୍ଧାନ",
+      "training": "ତାଲିମ",
+      "aiAssistant": "AI ସହାୟକ",
+      "campaigns": "ସଚେତନତା ଅଭିଯାନ",
+      "gameplay": "ଡିଜିଟାଲ୍ ଡିଟେକ୍ଟିଭ୍",
+      "phishingSimulator": "ଫିସିଂ ସିମୁଲେଟର"
+    },
+    "hero": {
+      "title": "ପୋଲିସ କମାଣ୍ଡ ଟାସ୍କ ଫୋର୍ସ",
+      "subtitle": "ସାଇବର ପୋଲିସ ଅଧିକାରୀ, ଏକାଡେମି କ୍ୟାଡେଟ୍ ଏବଂ ଡିଜିଟାଲ ଫୋରେନ୍ସିକ୍ ଦଳଗୁଡ଼ିକର ଅଧିକାରିତା ମିଶନ ଇଣ୍ଟରଫେସ୍। ସମନ୍ୱିତ ଟେକଡାଉନ୍ ଚଲାନ୍ତୁ, ପ୍ରମାଣ ସଂରକ୍ଷଣ କରନ୍ତୁ, ଏବଂ ଆଇନ-ପ୍ରଶାସନିକ କଠୋରତା ସହିତ ସାଇବର ସତର୍କତା ପ୍ରସାରଣ କରନ୍ତୁ।",
+      "enterCommand": "କମାଣ୍ଡ ପ୍ରବେଶ କରନ୍ତୁ",
+      "scanEvidence": "ପ୍ରମାଣ ସ୍କାନ୍ କରନ୍ତୁ",
+      "casesAnalyzed": "ବିବାଦ ବିଶ୍ଳେଷଣ",
+      "evidenceLogged": "ପ୍ରମାଣ ଲଗ୍ ହୋଇଛି",
+      "averageResponse": "ହାରାହାରି ପ୍ରତିକ୍ରିୟା"
+    },
+    "caution": {
+      "tapeText": "ସାଇବର ସତର୍କତା — ତଥ୍ୟ ବାଣ୍ଟନ୍ତୁ ନାହିଁ — ଡିଜିଟାଲ ଅପରାଧ ସ୍ଥଳ — କେବଳ ସୁରକ୍ଷିତ ଚ୍ୟାନେଲ୍",
+      "tape": "ସାଇବର ସତର୍କତା — ତଥ୍ୟ ବାଣ୍ଟନ୍ତୁ ନାହିଁ — ଡିଜିଟାଲ ଅପରାଧ ସ୍ଥଳ — କେବଳ ସୁରକ୍ଷିତ ଚ୍ୟାନେଲ୍",
+      "message": "ସକ୍ରିୟ ଅନୁସନ୍ଧାନ: ସମସ୍ତ ପ୍ରସାରଣ ପୋଲିସ ସାଇବର ଅପରାଧ ଏକକ ଦ୍ୱାରା ନିରୀକ୍ଷଣ କରାଯାଉଛି।"
+    },
+    "missionPillars": {
+      "badge": "ସାଇବର ପୋଲିସ ନିର୍ଦ୍ଦେଶ ୦୭",
+      "title": "ମିଶନ ସ୍ତମ୍ଭ",
+      "description": "ପ୍ରତ୍ୟେକ ବିଭାଗ ଆମର କ୍ୟାଡେଟ୍ ଗୁଡ଼ିକୁ ତୀକ୍ଷ୍ଣ ରଖେ—ଆଇନ ପ୍ରଶାସନିକ ଅନୁଶାସନ, ସାଇବର ସୁରକ୍ଷା ବିଶେଷଜ୍ଞତା, ଏବଂ ଛାତ୍ର-ବନ୍ଧୁତ୍ୱପୂର୍ଣ୍ଣ କାହାଣୀ ମିଶାଇ ପ୍ରତ୍ୟେକ ପାଠକୁ ଏକ ଅଧିକାରିତା ଅପରେଶନ୍ ଭଳି ଅନୁଭବ କରାଏ।",
+      "digitalPatrols": {
+        "title": "ଡିଜିଟାଲ ପ୍ୟାଟ୍ରୋଲ୍",
+        "description": "ଲାଇଭ୍ ଡ୍ୟାସବୋର୍ଡ୍ କ୍ୟାମ୍ପସ୍-ବ୍ୟାପୀ ସତର୍କତା ଦେଖାଏ, ଅସ୍ୱାଭାବିକତା ଚିହ୍ନିତ କରେ, ଏବଂ ସ୍ମାର୍ଟ୍ ନିଷ୍ପତ୍ତି ପାଇଁ ଘଟଣା ଫୁଟେଜ୍ ପୁନରାବୃତ୍ତି କରେ।",
+        "features": [
+          "ଅନୁକୂଳ ସତର୍କତା ସ୍ତର",
+          "ଜିଓ-ଟ୍ୟାଗ୍ ହୋଇଥିବା ଘଟଣା",
+          "ବିପଦ ପ୍ଲେବ୍ୟାକ୍ ଟାଇମଲାଇନ୍"
+        ]
+      },
+      "forensicsLab": {
+        "title": "ଫୋରେନ୍ସିକ୍ ଲ୍ୟାବ୍",
+        "description": "ଛାତ୍ରମାନେ ଫିସିଂ ନମୁନା ବିଶ୍ଳେଷଣ କରନ୍ତି, ମେଟାଡାଟା ଡିକ୍ରିପ୍ଟ୍ କରନ୍ତି, ଏବଂ ବାସ୍ତବ ବିଶ୍ୱ ପୋଲିସ କେସ୍ ଫାଇଲ୍ ସହିତ ପ୍ରମାଣ ତୁଳନା କରନ୍ତି।",
+        "features": [
+          "ପ୍ୟାକେଟ୍ କ୍ୟାପଚର୍ କାହାଣୀ",
+          "ଆର୍ଟିଫ୍ୟାକ୍ଟ୍ ହିଟ୍ ମ୍ୟାପ୍",
+          "କେସ୍ ଡୋସିଏର୍ ଏକ୍ସପୋର୍ଟ୍"
+        ]
+      },
+      "cadetAcademy": {
+        "title": "କ୍ୟାଡେଟ୍ ଏକାଡେମି",
+        "description": "ସ୍ତର-ଆଧାରିତ ତାଲିମ୍ ରାସ୍ତା ସଚେତନତା ଖେଳିତ କରେ, ସଠିକତା, ଦଳ କାର୍ଯ୍ୟ, ଏବଂ ମିଶନ୍ ପ୍ରସ୍ତୁତି ପାଇଁ ବ୍ୟାଜ୍ ପ୍ରଦାନ କରେ।",
+        "features": [
+          "ଦୃଶ୍ୟ-ଆଧାରିତ କ୍ୱିଜ୍",
+          "ବ୍ୟାଜ୍ ଏବଂ ରିବନ୍ ସିଷ୍ଟମ୍",
+          "ମେଣ୍ଟର୍ ଫିଡବ୍ୟାକ୍ ଲୁପ୍"
+        ]
+      },
+      "incidentDesk": {
+        "title": "ଘଟଣା ଡେସ୍କ୍",
+        "description": "ଦ୍ରୁତ ଟ୍ରାଇଏଜ୍ ଟେମ୍ପଲେଟ୍ ଛାତ୍ରମାନଙ୍କୁ ଏସ୍କାଲେସନ୍ ସ୍କ୍ରିପ୍ଟ୍, ପ୍ରମାଣ ଅପଲୋଡ୍, ଏବଂ ସଂଚାର ଡ୍ରିଲ୍ ମାଧ୍ୟମରେ ଗାଇଡ୍ କରେ।",
+        "features": [
+          "ଏକ-କ୍ଲିକ୍ ଏସ୍କାଲେସନ୍",
+          "ସୁରକ୍ଷିତ ପ୍ରମାଣ ଭଲ୍ଟ୍",
+          "ପ୍ରସ୍ତୁତ-ପ୍ରେରଣ ବ୍ରିଫିଂ"
+        ]
+      },
+      "ribbon": {
+        "cadetFocus": "କ୍ୟାଡେଟ୍ ଫୋକସ୍",
+        "cadetFocusValue": "ମଧ୍ୟମ ଏବଂ ଉଚ୍ଚ ବିଦ୍ୟାଳୟ",
+        "missionTempo": "ମିଶନ୍ ଟେମ୍ପୋ",
+        "missionTempoValue": "୨୪/୭ ନିରୀକ୍ଷଣ",
+        "secureNodes": "ସୁରକ୍ଷିତ ନୋଡ୍",
+        "secureNodesValue": "୫୬ ସ୍ମାର୍ଟ୍ କ୍ୟାମ୍ପସ୍",
+        "leadAgency": "ନେତୃତ୍ୱ ଏଜେନ୍ସି",
+        "leadAgencyValue": "ସାଇବର ପୋଲିସ ମିତ୍ରତା"
+      }
+    },
+    "investigation": {
+      "title": "ଅନୁସନ୍ଧାନ ନିୟନ୍ତ୍ରଣ ଡେକ୍",
+      "subtitle": "ସାଇବର ପୋଲିସ ଅନୁସନ୍ଧାନକାରୀ, ଡିଜିଟାଲ ଫୋରେନ୍ସିକ୍ ପରୀକ୍ଷକ, ଏବଂ କ୍ୟାମ୍ପସ୍ ପ୍ରତିକ୍ରିୟା ମୁଖ୍ୟମାନଙ୍କ ପାଇଁ ନିର୍ମିତ ଶିଲ୍ଡ୍-ଗ୍ରେଡ୍ ମୋଡ୍ୟୁଲ୍ ପ୍ରସ୍ତୁତ କରନ୍ତୁ।",
+      "threatSurveillance": {
+        "title": "ବିପଦ ନିରୀକ୍ଷଣ ଡେସ୍କ୍",
+        "description": "କ୍ୟାମ୍ପସ୍ ଟେଲିମେଟ୍ରି ସହିତ ଆଇନ-ପ୍ରଶାସନିକ ଇଣ୍ଟେଲ୍ ଫିଡ୍ କ୍ରସ୍-ରେଫରେନ୍ସ୍ କରନ୍ତୁ, ସତର୍କତା ପ୍ରସାରଣ କରନ୍ତୁ, ଏବଂ ନୀଳ-ସାଇରେନ୍ ଲକ୍-ଡାଉନ୍ ଟ୍ରିଗର୍ କରନ୍ତୁ।",
+        "features": [
+          "ଶିଲ୍ଡ୍-ପ୍ରସ୍ତୁତ ଡ୍ୟାସବୋର୍ଡ୍",
+          "ଲାଇଭ୍ ପ୍ୟାଟ୍ରୋଲ୍ ମୋଡ୍",
+          "AI ଏସ୍କାଲେସନ୍ ଟିପ୍"
+        ]
+      },
+      "evidenceChain": {
+        "title": "ପ୍ରମାଣ ଏବଂ କଷ୍ଟୋଡିର ଶୃଙ୍ଖଳା",
+        "description": "କୋର୍ଟ-ପ୍ରସ୍ତୁତ କେସ୍ ପାଇଁ ଡିଜାଇନ୍ କରାଯାଇଥିବା ଅଡିଟ୍ ଟ୍ରେଲ୍ ସହିତ ପ୍ୟାକେଟ୍ କ୍ୟାପଚର୍, ଡିଭାଇସ୍ ଡମ୍ପ୍, ଏବଂ ଛାତ୍ର ରିପୋର୍ଟ୍ ପାଇଁ ସୁରକ୍ଷିତ ଲକର୍।",
+        "features": [
+          "ଟାମ୍ପର୍-ପ୍ରୁଫ୍ ଲକର୍",
+          "କଷ୍ଟୋଡି ମ୍ୟାନିଫେଷ୍ଟ୍",
+          "ଦ୍ରୁତ ଏକ୍ସପୋର୍ଟ୍ ପ୍ୟାକ୍"
+        ]
+      },
+      "incidentBriefing": {
+        "title": "ଘଟଣା ବ୍ରିଫିଂ ସ୍ଟୁଡିଓ",
+        "description": "ଅଧିକାରିତା ରିପୋର୍ଟ୍ ଜେନେରେଟ୍ କରନ୍ତୁ, ସତର୍କତା-ଟେପ୍ ସୂଚନା ବାଣ୍ଟନ୍ତୁ, ଏବଂ ଛାତ୍ର ସଚେତନତା ଡ୍ରିଲ୍ ପାଇଁ ମେଣ୍ଟର୍ ମାର୍ଗଦର୍ଶନ ପ୍ରିଲୋଡ୍ କରନ୍ତୁ।",
+        "features": [
+          "ସତର୍କତା ଟେମ୍ପଲେଟ୍",
+          "କ୍ୟାଡେଟ୍ ବ୍ରିଫିଂ ପ୍ୟାକ୍",
+          "ପ୍ରତିକ୍ରିୟା ପ୍ଲେବୁକ୍"
+        ]
+      }
+    },
+    "dashboard": {
+      "title": "ସୁରକ୍ଷା କମାଣ୍ଡ ସେଣ୍ଟର୍",
+      "subtitle": "ରିଆଲ୍-ଟାଇମ୍ ବିପଦ ନିରୀକ୍ଷଣ ଏବଂ AI-ଚାଳିତ ସୁରକ୍ଷା ବିଶ୍ଳେଷଣ",
+      "autoRefresh": "ଅଟୋ ରିଫ୍ରେଶ୍: ବନ୍ଦ",
+      "autoRefreshOn": "ଅଟୋ ରିଫ୍ରେଶ୍: ଚାଲୁ",
+      "systemStatus": "ସିଷ୍ଟମ୍ ସ୍ଥିତି",
+      "secure": "ସୁରକ୍ଷିତ",
+      "allSystemsOperational": "ସମସ୍ତ ସିଷ୍ଟମ୍ କାର୍ଯ୍ୟକ୍ଷମ",
+      "threatsBlocked": "ବିପଦ ଅବରୋଧିତ",
+      "today": "ଆଜି",
+      "fromYesterday": "ଗତକାଲିରୁ",
+      "teamTraining": "ଦଳ ତାଲିମ୍",
+      "complete": "ସମ୍ପୂର୍ଣ୍ଣ",
+      "responseTime": "ପ୍ରତିକ୍ରିୟା ସମୟ",
+      "average": "ହାରାହାରି",
+      "improvement": "ଉନ୍ନତି",
+      "aiSecurityScore": "AI ସୁରକ୍ଷା ସ୍କୋର୍",
+      "aiPowered": "AI ଚାଳିତ",
+      "securityScore": "ସୁରକ୍ଷା ସ୍କୋର୍",
+      "threatLevel": "ବିପଦ ସ୍ତର",
+      "low": "ନିମ୍ନ",
+      "riskAssessment": "ବିପଦ ମୂଲ୍ୟାଙ୍କନ",
+      "minimal": "ନ୍ୟୁନତମ",
+      "realtimeThreats": "ରିଆଲ୍-ଟାଇମ୍ ବିପଦ",
+      "live": "ଲାଇଭ୍",
+      "phishingAttempt": "ଫିସିଂ ଚେଷ୍ଟା",
+      "minAgo": "ମିନିଟ୍ ପୂର୍ବେ",
+      "blocked": "ଅବରୋଧିତ",
+      "malwareDetection": "ମାଲୱେୟାର୍ ସନ୍ଧାନ",
+      "suspiciousLogin": "ସନ୍ଦେହଜନକ ଲଗଇନ୍",
+      "investigating": "ଅନୁସନ୍ଧାନ କରୁଛି",
+      "networkActivity": "ନେଟୱର୍କ୍ ସକ୍ରିୟତା",
+      "threatsBlockedWeek": "ବିପଦ ଅବରୋଧିତ",
+      "thisWeek": "ଏହି ସପ୍ତାହ",
+      "phishingAttempts": "ଫିସିଂ ଚେଷ୍ଟା",
+      "monthToDate": "ମାସରୁ ତାରିଖ",
+      "trainingCompleted": "ତାଲିମ୍ ସମ୍ପୂର୍ଣ୍ଣ",
+      "completionRate": "ସମାପ୍ତି ହାର",
+      "incidentsReported": "ଘଟଣା ରିପୋର୍ଟ୍",
+      "last30Days": "ଶେଷ ୩୦ ଦିନ",
+      "phishingAttemptsOverTime": "ସମୟ ସହିତ ଫିସିଂ ଚେଷ୍ଟା",
+      "recentSecurityAlerts": "ସାମ୍ପ୍ରତିକ ସୁରକ୍ଷା ସତର୍କତା",
+      "date": "ତାରିଖ",
+      "type": "ପ୍ରକାର",
+      "status": "ସ୍ଥିତି",
+      "action": "କାର୍ଯ୍ୟ",
+      "phishingEmail": "ଫିସିଂ ଇମେଲ୍",
+      "high": "ଉଚ୍ଚ",
+      "medium": "ମଧ୍ୟମ",
+      "review": "ସମୀକ୍ଷା",
+      "loginAttempt": "ଲଗଇନ୍ ଚେଷ୍ଟା",
+      "investigate": "ଅନୁସନ୍ଧାନ କରନ୍ତୁ",
+      "malwareAlert": "ମାଲୱେୟାର୍ ସତର୍କତା",
+      "view": "ଦେଖନ୍ତୁ"
+    },
+    "phishing": {
+      "title": "ଫିସିଂ ସନ୍ଧାନ",
+      "subtitle": "ସମ୍ଭାବ୍ୟ ଫିସିଂ ବିପଦ ପାଇଁ ଇମେଲ୍ ଏବଂ URL ବିଶ୍ଳେଷଣ କରନ୍ତୁ",
+      "emailAnalysis": "ଇମେଲ୍ ବିଶ୍ଳେଷଣ",
+      "senderEmail": "ପ୍ରେରକ ଇମେଲ୍",
+      "senderEmailPlaceholder": "sender@example.com",
+      "subject": "ବିଷୟ",
+      "subjectPlaceholder": "ଇମେଲ୍ ବିଷୟ ଧାଡି",
+      "emailBody": "ଇମେଲ୍ ବଡି",
+      "emailBodyPlaceholder": "ଇମେଲ୍ ବିଷୟବସ୍ତୁ ଏଠାରେ ପେଷ୍ଟ୍ କରନ୍ତୁ...",
+      "analyzeEmail": "ଇମେଲ୍ ବିଶ୍ଳେଷଣ କରନ୍ତୁ",
+      "urlAnalysis": "URL ବିଶ୍ଳେଷଣ",
+      "suspiciousUrl": "ସନ୍ଦେହଜନକ URL",
+      "urlPlaceholder": "https://suspicious-website.com",
+      "analyzeUrl": "URL ବିଶ୍ଳେଷଣ କରନ୍ତୁ",
+      "analysisResults": "ବିଶ୍ଳେଷଣ ଫଳାଫଳ",
+      "confidence": "ଆତ୍ମବିଶ୍ୱାସ",
+      "detectedThreats": "ଚିହ୍ନିତ ବିପଦ:",
+      "recommendations": "ସୁପାରିଶ:"
+    },
+    "training": {
+      "title": "ସୁରକ୍ଷା ତାଲିମ୍",
+      "subtitle": "ଆପଣଙ୍କର ଦଳର ସାଇବର ସୁରକ୍ଷା ସଚେତନତା ବୃଦ୍ଧି କରନ୍ତୁ",
+      "yourTrainingProgress": "ଆପଣଙ୍କର ତାଲିମ୍ ଅଗ୍ରଗତି:",
+      "badgesEarned": "ଅର୍ଜିତ ବ୍ୟାଜ୍:",
+      "motivationalMessage": "ଆପଣ ଲେଭେଲ୍ ୧ ସମାପ୍ତ କରିବାକୁ ୧ ପଦ ଦୂରରେ ଅଛନ୍ତି!",
+      "trainingModule": "ତାଲିମ୍ ମୋଡ୍ୟୁଲ୍",
+      "close": "ବନ୍ଦ କରନ୍ତୁ",
+      "next": "ପରବର୍ତ୍ତୀ",
+      "phishingAwareness": {
+        "title": "ଫିସିଂ ସଚେତନତା",
+        "duration": "୧୫ ମିନିଟ୍",
+        "description": "ବାସ୍ତବ ବିଶ୍ୱ ଉଦାହରଣ ମାଧ୍ୟମରେ ଫିସିଂ ଆକ୍ରମଣ ଚିହ୍ନିତ ଏବଂ ଏହାକୁ ଏଡ଼ାଇବା ଶିଖନ୍ତୁ",
+        "notStarted": "ଆରମ୍ଭ ହୋଇନାହିଁ",
+        "startTraining": "ତାଲିମ୍ ଆରମ୍ଭ କରନ୍ତୁ",
+        "inProgress": "ଚାଲିଛି",
+        "continueTraining": "ତାଲିମ୍ ଜାରି ରଖନ୍ତୁ",
+        "completed": "ସମ୍ପୂର୍ଣ୍ଣ",
+        "retakeTraining": "ତାଲିମ୍ ପୁନର୍ବାର ନିଅନ୍ତୁ"
+      },
+      "passwordSecurity": {
+        "title": "ପାସୱାର୍ଡ୍ ସୁରକ୍ଷା",
+        "duration": "୧୦ ମିନିଟ୍",
+        "description": "ପାସୱାର୍ଡ୍ ସୃଷ୍ଟି ଏବଂ ପରିଚାଳନା ସର୍ବୋତ୍ତମ ଅଭ୍ୟାସ ଆୟତ୍ତ କରନ୍ତୁ"
+      },
+      "socialEngineering": {
+        "title": "ସାମାଜିକ ଇଞ୍ଜିନିୟରିଂ",
+        "duration": "୨୦ ମିନିଟ୍",
+        "description": "ସାମାଜିକ ଇଞ୍ଜିନିୟରିଂ ଆକ୍ରମଣ ଚିହ୍ନିତ ଏବଂ ଏହାକୁ ପ୍ରତିରୋଧ କରନ୍ତୁ"
+      },
+      "dataProtection": {
+        "title": "ତଥ୍ୟ ସୁରକ୍ଷା",
+        "duration": "୧୫ ମିନିଟ୍",
+        "description": "ସମ୍ବେଦନଶୀଳ ତଥ୍ୟ ସୁରକ୍ଷା ଏବଂ ଗୋପନୀୟତା ବଜାୟ ରଖିବା ବୁଝନ୍ତୁ"
+      }
+    },
+    "chatbot": {
+      "title": "AI ସୁରକ୍ଷା ସହାୟକ",
+      "subtitle": "ବୁଦ୍ଧିମାନ ବିପଦ ବିଶ୍ଳେଷଣ ଏବଂ ରିଆଲ୍-ଟାଇମ୍ ସୁରକ୍ଷା ମାର୍ଗଦର୍ଶନ",
+      "assistantName": "ସାଇବରAI ସହାୟକ",
+      "onlineReady": "ଅନଲାଇନ୍ ଏବଂ ପ୍ରସ୍ତୁତ",
+      "capabilities": {
+        "threatAnalysis": "ବିପଦ ବିଶ୍ଳେଷଣ",
+        "securityGuidance": "ସୁରକ୍ଷା ମାର୍ଗଦର୍ଶନ",
+        "realtimeMonitoring": "ରିଆଲ୍-ଟାଇମ୍ ନିରୀକ୍ଷଣ"
+      },
+      "greeting": "ନମସ୍କାର! ମୁଁ ଆପଣଙ୍କର AI-ଚାଳିତ ସାଇବର ସୁରକ୍ଷା ସହାୟକ। ମୁଁ ବିପଦ ବିଶ୍ଳେଷଣ, ସୁରକ୍ଷା ସର୍ବୋତ୍ତମ ଅଭ୍ୟାସ, ଏବଂ ରିଆଲ୍-ଟାଇମ୍ ନିରୀକ୍ଷଣରେ ସାହାଯ୍ୟ କରିପାରିବି। ଆଜି ମୁଁ ଆପଣଙ୍କୁ କିପରି ସାହାଯ୍ୟ କରିପାରିବି?",
+      "analyzeThreats": "ବିପଦ ବିଶ୍ଳେଷଣ କରନ୍ତୁ",
+      "securityScan": "ସୁରକ୍ଷା ସ୍କାନ୍",
+      "phishingDetection": "ଫିସିଂ ସନ୍ଧାନ",
+      "passwordSecurity": "ପାସୱାର୍ଡ୍ ସୁରକ୍ଷା",
+      "malwareProtection": "ମାଲୱେୟାର୍ ସୁରକ୍ଷା",
+      "reportIncident": "ଘଟଣା ରିପୋର୍ଟ୍ କରନ୍ତୁ",
+      "placeholder": "ସାଇବର ସୁରକ୍ଷା ବିପଦ, ସର୍ବୋତ୍ତମ ଅଭ୍ୟାସ, କିମ୍ବା ସୁରକ୍ଷା ବିଶ୍ଳେଷଣ ଅନୁରୋଧ ବିଷୟରେ ମୋତେ ପଚାରନ୍ତୁ...",
+      "suggestions": {
+        "passwordSecurity": "ପାସୱାର୍ଡ୍ ସୁରକ୍ଷା ଟିପ୍",
+        "networkAnalysis": "ନେଟୱର୍କ୍ ବିଶ୍ଳେଷଣ",
+        "latestThreats": "ସର୍ବାଧୁନିକ ବିପଦ"
+      },
+      "reportModal": {
+        "title": "ସୁରକ୍ଷା ସମସ୍ୟା ରିପୋର୍ଟ୍ କରନ୍ତୁ",
+        "issueType": "ସମସ୍ୟା ପ୍ରକାର",
+        "selectIssueType": "ସମସ୍ୟା ପ୍ରକାର ବାଛନ୍ତୁ",
+        "phishingEmail": "ଫିସିଂ ଇମେଲ୍",
+        "malware": "ମାଲୱେୟାର୍/ସନ୍ଦେହଜନକ ଫାଇଲ୍",
+        "unauthorizedAccess": "ଅନନୁମୋଦିତ ପ୍ରବେଶ",
+        "dataBreach": "ତଥ୍ୟ ଉଲ୍ଲଂଘନ",
+        "other": "ଅନ୍ୟ",
+        "description": "ବର୍ଣ୍ଣନା",
+        "describeIssue": "ବିସ୍ତୃତରେ ସୁରକ୍ଷା ସମସ୍ୟା ବର୍ଣ୍ଣନା କରନ୍ତୁ...",
+        "urgency": "ଜରୁରିତା ସ୍ତର",
+        "selectUrgency": "ଜରୁରିତା ବାଛନ୍ତୁ",
+        "low": "ନିମ୍ନ",
+        "medium": "ମଧ୍ୟମ",
+        "high": "ଉଚ୍ଚ",
+        "critical": "ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ",
+        "cancel": "ବାତିଲ୍ କରନ୍ତୁ",
+        "submitReport": "ରିପୋର୍ଟ୍ ଦାଖଲ୍ କରନ୍ତୁ"
+      }
+    },
+    "user": {
+      "demoUser": "ଡେମୋ ଉପଭୋକ୍ତା",
+      "online": "ଅନଲାଇନ୍"
+    },
+    "common": {
+      "cyberTips": "ସାଇବର ଟିପ୍",
+      "analyzing": "ବିଶ୍ଳେଷଣ କରୁଛି...",
+      "justNow": "ଏବେ ଠିକ୍"
+    },
+    "campaigns": {
+      "title": "ସଚେତନତା ଅଭିଯାନ ସମନ୍ୱୟ",
+      "subtitle": "ସାଇବର ସୁରକ୍ଷା ସଚେତନତା ପ୍ରସାରଣ ପାଇଁ QR କୋଡ୍ ଏବଂ ରେଫରାଲ୍ ଲିଙ୍କ୍ ସୃଷ୍ଟି କରନ୍ତୁ",
+      "badge": "ଅଧିକାରିତା ଅଭିଯାନ ପୋର୍ଟାଲ୍",
+      "cautionMessage": "ଦାୟିତ୍ୱପୂର୍ଣ୍ଣ ଭାବରେ ବାଣ୍ଟନ୍ତୁ | ସମସ୍ତ ଅଭିଯାନ ସାମଗ୍ରୀ ସାଇବର ପୋଲିସ ଟାସ୍କ ଫୋର୍ସ୍ ଦ୍ୱାରା ନିରୀକ୍ଷଣ କରାଯାଏ |",
+      "participationTitle": "ଅଭିଯାନ ଅଂଶଗ୍ରହଣ",
+      "participationDescription": "ସାଇବର ସୁରକ୍ଷା ସଚେତନତା ପ୍ରସାରଣର ମିଶନରେ ଯୋଗ ଦିଅନ୍ତୁ | QR କୋଡ୍ ଏବଂ ରେଫରାଲ୍ ଲିଙ୍କ୍ ସୃଷ୍ଟି କରନ୍ତୁ ଯାହା ଆପଣଙ୍କର ସମ୍ପ୍ରଦାୟ ସହିତ ବାଣ୍ଟିବାକୁ |",
+      "qrCodesTitle": "QR କୋଡ୍",
+      "qrCodesDescription": "ଦ୍ରୁତ ବାଣ୍ଟିବା ଏବଂ ସାଇବର ସୁରକ୍ଷା ସମ୍ବଳକୁ ସହଜରେ ପ୍ରବେଶ ପାଇଁ QR କୋଡ୍ ସୃଷ୍ଟି କରନ୍ତୁ |",
+      "shareWebsite": "ୱେବସାଇଟ୍ ବାଣ୍ଟନ୍ତୁ",
+      "shareWebsiteDesc": "ଅନ୍ୟମାନଙ୍କ ସହିତ ଏହି ସାଇବର ସୁରକ୍ଷା ପୋର୍ଟାଲ୍ ବାଣ୍ଟିବାକୁ ସ୍କାନ୍ କରନ୍ତୁ",
+      "joinCampaign": "ଅଭିଯାନରେ ଯୋଗ ଦିଅନ୍ତୁ",
+      "joinCampaignDesc": "ଆମର ସାଇବର ସୁରକ୍ଷା ସଚେତନତା ଅଭିଯାନରେ ଯୋଗ ଦେବାକୁ ସ୍କାନ୍ କରନ୍ତୁ",
+      "cyberResources": "ସାଇବର ସୁରକ୍ଷା ସମ୍ବଳ",
+      "resourcesDesc": "ସାଇବର ସୁରକ୍ଷା ସମ୍ବଳ ଏବଂ ତାଲିମ୍ ସାମଗ୍ରୀକୁ ପ୍ରବେଶ କରିବାକୁ ସ୍କାନ୍ କରନ୍ତୁ",
+      "download": "ଡାଉନଲୋଡ୍",
+      "copyLink": "ଲିଙ୍କ୍ କପି କରନ୍ତୁ",
+      "referralLinksTitle": "ରେଫରାଲ୍ ଲିଙ୍କ୍",
+      "referralLinksDescription": "ସମ୍ପ୍ରଦାୟ ଅଂଶଗ୍ରହଣ ଟ୍ରାକ୍ କରିବା ଏବଂ ବାଣ୍ଟିବାକୁ ଉତ୍ସାହିତ କରିବା ପାଇଁ ଅନନ୍ୟ ରେଫରାଲ୍ ଲିଙ୍କ୍ ସୃଷ୍ଟି କରନ୍ତୁ |",
+      "referralName": "ଆପଣଙ୍କର ନାମ / ସଂଗଠନ",
+      "referralNamePlaceholder": "ଆପଣଙ୍କର ନାମ କିମ୍ବା ସଂଗଠନ ପ୍ରବେଶ କରନ୍ତୁ",
+      "generateLink": "ରେଫରାଲ୍ ଲିଙ୍କ୍ ସୃଷ୍ଟି କରନ୍ତୁ",
+      "yourReferralLink": "ଆପଣଙ୍କର ରେଫରାଲ୍ ଲିଙ୍କ୍",
+      "copy": "କପି କରନ୍ତୁ",
+      "clicks": "କ୍ଲିକ୍:",
+      "referrals": "ରେଫରାଲ୍:",
+      "totalQRScans": "ମୋଟ QR ସ୍କାନ୍",
+      "totalReferrals": "ମୋଟ ରେଫରାଲ୍",
+      "totalShares": "ମୋଟ ବାଣ୍ଟିବା",
+      "activeParticipants": "ସକ୍ରିୟ ଅଂଶଗ୍ରହଣକାରୀ"
+    },
+    "gameplay": {
+      "title": "ଡିଜିଟାଲ୍ ଡିଟେକ୍ଟିଭ୍ ମିଶନ୍ ସେଣ୍ଟର୍",
+      "subtitle": "ସାଇବର ଅପରାଧ ସମାଧାନ କରନ୍ତୁ, ପ୍ରମାଣ ସଂଗ୍ରହ କରନ୍ତୁ, ଏବଂ ସାଇବର ଡିଫେନ୍ଡର୍ ଭାବରେ ଡିଜିଟାଲ୍ ଦୁନିଆକୁ ସୁରକ୍ଷିତ କରନ୍ତୁ",
+      "yourRank": "ଆପଣଙ୍କର ରାଙ୍କ୍",
+      "ranks": {
+        "cadet": "କ୍ୟାଡେଟ୍",
+        "officer": "ଅଧିକାରୀ",
+        "inspector": "ନିରୀକ୍ଷକ",
+        "commander": "ସାଇବର କମାଣ୍ଡର୍"
+      },
+      "nextRank": "ପରବର୍ତ୍ତୀ: ଅଧିକାରୀ",
+      "badges": "ବ୍ୟାଜ୍",
+      "missionsCompleted": "ମିଶନ୍",
+      "points": "ପଏଣ୍ଟ୍",
+      "dayStreak": "ଦିନ ଷ୍ଟ୍ରିକ୍",
+      "badgesCollection": "ବ୍ୟାଜ୍ ସଂଗ୍ରହ",
+      "activeMissions": "ସକ୍ରିୟ ମିଶନ୍",
+      "newCaseAvailable": "ନୂଆ କେସ୍ ଉପଲବ୍ଧ!",
+      "caseFile": "କେସ୍ ଫାଇଲ୍",
+      "evidenceCollection": "ପ୍ରମାଣ ସଂଗ୍ରହ",
+      "close": "ବନ୍ଦ କରନ୍ତୁ",
+      "submitMission": "ଅନୁସନ୍ଧାନ ଦାଖଲ୍ କରନ୍ତୁ",
+      "gatherEvidence": "ନିମ୍ନଲିଖିତ ପ୍ରମାଣ ସଂଗ୍ରହ ଏବଂ ବିଶ୍ଳେଷଣ କରନ୍ତୁ:",
+      "missionTypes": {
+        "phishing": "ଫିସିଂ",
+        "password": "ପାସୱାର୍ଡ୍",
+        "data-protection": "ତଥ୍ୟ ସୁରକ୍ଷା",
+        "decoding": "ଡିକୋଡିଂ"
+      },
+      "badgeReward": "ବ୍ୟାଜ୍"
+    }
+  }
+}
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

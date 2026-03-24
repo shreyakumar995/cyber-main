@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberShield Pro - Advanced SME Cybersecurity Platform</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="cyber-background"></div>
+        <div class="network-lines"></div>
+        <div class="data-particles"></div>
+        <div class="holographic-overlay"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-icon">
+                    <i class="fas fa-shield-alt"></i>
+                    <div class="logo-glow"></div>
+                </div>
+                <span class="logo-text">Awario – Awareness + Warrior</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#dashboard" class="nav-link active" data-section="dashboard">
+                    <i class="fas fa-tachometer-alt"></i> 
+                    <span>Dashboard</span>
+                </a>
+                <a href="#phishing" class="nav-link" data-section="phishing">
+                    <i class="fas fa-fish"></i> 
+                    <span>Threat Detection</span>
+                </a>
+                <a href="#training" class="nav-link" data-section="training">
+                    <i class="fas fa-graduation-cap"></i> 
+                    <span>Training</span>
+                </a>
+                <a href="#chatbot" class="nav-link" data-section="chatbot">
+                    <i class="fas fa-robot"></i> 
+                    <span>AI Assistant</span>
+                </a>
+            </div>
+            <div class="nav-user">
+                <div class="user-avatar">
+                    <i class="fas fa-user"></i>
+                </div>
+                <span class="user-info">
+                    <span class="user-name">Demo User</span>
+                    <span class="user-status">Online</span>
+                </span>
+            </div>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="title-line">Advanced</span>
+                        <span class="title-line highlight">Cybersecurity</span>
+                        <span class="title-line">for SMEs</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        AI-powered threat detection, real-time monitoring, and comprehensive protection 
+                        designed specifically for small and medium enterprises.
+                    </p>
+                    <div class="hero-actions">
+                        <button class="btn btn-primary btn-glow">
+                            <i class="fas fa-rocket"></i>
+                            <span>Start Free Trial</span>
+                        </button>
+                        <button class="btn btn-secondary">
+                            <i class="fas fa-play"></i>
+                            <span>Watch Demo</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="cyber-cube">
+                        <div class="cube-face front"></div>
+                        <div class="cube-face back"></div>
+                        <div class="cube-face right"></div>
+                        <div class="cube-face left"></div>
+                        <div class="cube-face top"></div>
+                        <div class="cube-face bottom"></div>
+                    </div>
+                    <div class="floating-elements">
+                        <div class="floating-icon icon-1"><i class="fas fa-shield-alt"></i></div>
+                        <div class="floating-icon icon-2"><i class="fas fa-lock"></i></div>
+                        <div class="floating-icon icon-3"><i class="fas fa-eye"></i></div>
+                        <div class="floating-icon icon-4"><i class="fas fa-brain"></i></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dashboard Section -->
+        <section id="dashboard" class="content-section active">
+            <div class="section-header">
+                <h1>Security Command Center</h1>
+                <p>Real-time threat monitoring and AI-driven security analytics</p>
+                <div class="section-actions">
+                    <button id="auto-refresh-toggle" class="btn btn-secondary btn-sm" aria-pressed="false" title="Toggle auto refresh (every 2 minutes)">
+                        <i class="fas fa-sync-alt"></i>
+                        <span>Auto Refresh: Off</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Security Status Overview -->
+            <div class="security-overview">
+                <div class="status-card primary">
+                    <div class="status-icon">
+                        <i class="fas fa-shield-check"></i>
+                        <div class="status-glow"></div>
+                    </div>
+                    <div class="status-content">
+                        <h3>System Status</h3>
+                        <div class="status-value">
+                            <span class="value-number">98.7%</span>
+                            <span class="value-label">Secure</span>
+                        </div>
+                        <div class="status-indicator">
+                            <div class="indicator-dot active"></div>
+                            <span>All systems operational</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="status-card">
+                    <div class="status-icon">
+                        <i class="fas fa-bug"></i>
+                    </div>
+                    <div class="status-content">
+                        <h3>Threats Blocked</h3>
+                        <div class="status-value">
+                            <span class="value-number">1,247</span>
+                            <span class="value-label">Today</span>
+                        </div>
+                        <div class="trend-indicator positive">
+                            <i class="fas fa-arrow-up"></i>
+                            <span>+12% from yesterday</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="status-card">
+                    <div class="status-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="status-content">
+                        <h3>Team Training</h3>
+                        <div class="status-value">
+                            <span class="value-number">87%</span>
+                            <span class="value-label">Complete</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 87%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="status-card">
+                    <div class="status-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="status-content">
+                        <h3>Response Time</h3>
+                        <div class="status-value">
+                            <span class="value-number">2.3s</span>
+                            <span class="value-label">Average</span>
+                        </div>
+                        <div class="trend-indicator positive">
+                            <i class="fas fa-arrow-down"></i>
+                            <span>-0.5s improvement</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI Security Analytics -->
+            <div class="analytics-grid">
+                <div class="analytics-card main">
+                    <div class="card-header">
+                        <h3>AI Security Score</h3>
+                        <div class="ai-indicator">
+                            <i class="fas fa-brain"></i>
+                            <span>AI Powered</span>
+                        </div>
+                    </div>
+                    <div class="security-gauge">
+                        <div class="gauge-container">
+                            <div class="gauge-circle">
+                                <div class="gauge-fill" data-score="87"></div>
+                                <div class="gauge-center">
+                                    <span class="gauge-score">87</span>
+                                    <span class="gauge-label">Security Score</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="gauge-details">
+                            <div class="detail-item">
+                                <span class="detail-label">Threat Level</span>
+                                <span class="detail-value low">Low</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Risk Assessment</span>
+                                <span class="detail-value">Minimal</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="analytics-card">
+                    <div class="card-header">
+                        <h3>Real-time Threats</h3>
+                        <div class="live-indicator">
+                            <div class="pulse-dot"></div>
+                            <span>Live</span>
+                        </div>
+                    </div>
+                    <div class="threat-feed">
+                        <div class="threat-item">
+                            <div class="threat-icon">
+                                <i class="fas fa-exclamation-triangle"></i>
+                            </div>
+                            <div class="threat-content">
+                                <span class="threat-type">Phishing Attempt</span>
+                                <span class="threat-time">2 min ago</span>
+                            </div>
+                            <div class="threat-status blocked">Blocked</div>
+                        </div>
+                        <div class="threat-item">
+                            <div class="threat-icon">
+                                <i class="fas fa-bug"></i>
+                            </div>
+                            <div class="threat-content">
+                                <span class="threat-type">Malware Detection</span>
+                                <span class="threat-time">5 min ago</span>
+                            </div>
+                            <div class="threat-status blocked">Blocked</div>
+                        </div>
+                        <div class="threat-item">
+                            <div class="threat-icon">
+                                <i class="fas fa-user-secret"></i>
+                            </div>
+                            <div class="threat-content">
+                                <span class="threat-type">Suspicious Login</span>
+                                <span class="threat-time">8 min ago</span>
+                            </div>
+                            <div class="threat-status investigating">Investigating</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="analytics-card">
+                    <div class="card-header">
+                        <h3>Network Activity</h3>
+                        <div class="activity-indicator">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                    </div>
+                    <div class="network-chart">
+                        <canvas id="network-activity-chart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Metrics Grid (Stat Cards) -->
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <div class="metric-icon">
+                        <i class="fas fa-shield-virus"></i>
+                    </div>
+                    <div class="metric-content">
+                        <h3>145</h3>
+                        <p>Threats Blocked</p>
+                        <span class="metric-change positive">this week</span>
+                    </div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-icon">
+                        <i class="fas fa-fish"></i>
+                    </div>
+                    <div class="metric-content">
+                        <h3>23</h3>
+                        <p>Phishing Attempts</p>
+                        <span class="metric-change negative">month to date</span>
+                    </div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="metric-content">
+                        <h3>60%</h3>
+                        <p>Training Completed</p>
+                        <span class="metric-change positive">completion rate</span>
+                    </div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-icon">
+                        <i class="fas fa-exclamation-triangle"></i>
+                    </div>
+                    <div class="metric-content">
+                        <h3>2</h3>
+                        <p>Incidents Reported</p>
+                        <span class="metric-change neutral">last 30 days</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Phishing Attempts Line Chart -->
+            <div class="chart-card">
+                <h3>Phishing Attempts Over Time</h3>
+                <canvas id="phishing-trend"></canvas>
+            </div>
+
+            <!-- Recent Alerts Table -->
+            <div class="alerts-section">
+                <h2>Recent Security Alerts</h2>
+                <div class="table-responsive">
+                    <table class="alerts-table">
+                        <thead>
+                            <tr>
+                                <th>Date</th>
+                                <th>Type</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>2025-10-14</td>
+                                <td>Phishing Email</td>
+                                <td><span class="status-badge high">High</span></td>
+                                <td><button class="btn btn-sm btn-primary">Review</button></td>
+                            </tr>
+                            <tr>
+                                <td>2025-10-13</td>
+                                <td>Login Attempt</td>
+                                <td><span class="status-badge medium">Medium</span></td>
+                                <td><button class="btn btn-sm btn-primary">Investigate</button></td>
+                            </tr>
+                            <tr>
+                                <td>2025-10-12</td>
+                                <td>Malware Alert</td>
+                                <td><span class="status-badge low">Low</span></td>
+                                <td><button class="btn btn-sm btn-primary">View</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cyber Tips Footer for Dashboard -->
+        <footer class="cyber-tips" data-context="dashboard">
+            <div class="tips-card">
+                <div class="tips-header">
+                    <i class="fas fa-lightbulb"></i>
+                    <span>Cyber Tips</span>
+                </div>
+                <div class="tips-content" id="tips-dashboard"></div>
+            </div>
+        </footer>
+
+        <!-- Phishing Detection Section -->
+        <section id="phishing" class="content-section">
+            <div class="section-header">
+                <h1>Phishing Detection</h1>
+                <p>Analyze emails and URLs for potential phishing threats</p>
+            </div>
+
+            <div class="phishing-tools">
+                <div class="tool-card">
+                    <h3><i class="fas fa-envelope"></i> Email Analysis</h3>
+                    <form id="email-analysis-form" class="analysis-form">
+                        <div class="form-group">
+                            <label for="email-sender">Sender Email</label>
+                            <input type="email" id="email-sender" placeholder="sender@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email-subject">Subject</label>
+                            <input type="text" id="email-subject" placeholder="Email subject line" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email-body">Email Body</label>
+                            <textarea id="email-body" rows="6" placeholder="Paste the email content here..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-search"></i> Analyze Email
+                        </button>
+                    </form>
+                </div>
+
+                <div class="tool-card">
+                    <h3><i class="fas fa-link"></i> URL Analysis</h3>
+                    <form id="url-analysis-form" class="analysis-form">
+                        <div class="form-group">
+                            <label for="url-input">Suspicious URL</label>
+                            <input type="url" id="url-input" placeholder="https://suspicious-website.com" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-search"></i> Analyze URL
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div id="analysis-results" class="analysis-results" style="display: none;">
+                <h3>Analysis Results</h3>
+                <div class="result-card">
+                    <div class="result-header">
+                        <span class="risk-level" id="risk-level">MEDIUM</span>
+                        <span class="confidence" id="confidence">85% Confidence</span>
+                    </div>
+                    <div class="result-content">
+                        <div class="result-summary">
+                            <p id="result-summary">This email shows signs of potential phishing activity.</p>
+                        </div>
+                        <div class="threats-list">
+                            <h4>Detected Threats:</h4>
+                            <ul id="threats-list">
+                                <li>Urgent language detected</li>
+                                <li>Suspicious sender domain</li>
+                            </ul>
+                        </div>
+                        <div class="recommendations">
+                            <h4>Recommendations:</h4>
+                            <ul id="recommendations-list">
+                                <li>Do not click any links in this email</li>
+                                <li>Report this email to IT security</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Training Section -->
+        <section id="training" class="content-section">
+            <div class="section-header">
+                <h1>Security Training</h1>
+                <p>Enhance your team's cybersecurity awareness</p>
+            </div>
+
+            <!-- Training Progress Banner -->
+            <div class="training-banner">
+                <div class="progress-info">
+                    <div class="progress-stats">
+                        <span class="progress-text">Your Training Progress: <strong>60%</strong></span>
+                        <span class="badges-text">Badges Earned: <strong>2</strong></span>
+                    </div>
+                    <div class="motivational-message">
+                        <i class="fas fa-trophy"></i>
+                        <span>You're 1 step away from completing Level 1!</span>
+                    </div>
+                </div>
+                <div class="overall-progress-bar">
+                    <div class="overall-progress-fill" style="width: 60%"></div>
+                </div>
+            </div>
+
+            <div class="training-modules">
+                <div class="module-card" data-module="phishing-awareness">
+                    <div class="module-header">
+                        <h3>Phishing Awareness</h3>
+                        <span class="module-duration">15 min</span>
+                    </div>
+                    <div class="module-content">
+                        <p>Learn to identify and avoid phishing attacks through real-world examples</p>
+                        <div class="module-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 0%"></div>
+                            </div>
+                            <span class="progress-text">Not Started</span>
+                        </div>
+                    </div>
+                    <div class="module-actions">
+                        <button class="btn btn-primary" onclick="startTraining('phishing-awareness')">
+                            Start Training
+                        </button>
+                        <a href="phishing-simulator/simulator.html" target="_blank" class="btn btn-secondary" style="margin-top: 10px; text-decoration: none; display: inline-block;">
+                            <i class="fas fa-gamepad"></i> Try Simulator
+                        </a>
+                    </div>
+                </div>
+
+                <div class="module-card" data-module="password-security">
+                    <div class="module-header">
+                        <h3>Password Security</h3>
+                        <span class="module-duration">10 min</span>
+                    </div>
+                    <div class="module-content">
+                        <p>Master password creation and management best practices</p>
+                        <div class="module-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 50%"></div>
+                            </div>
+                            <span class="progress-text">In Progress</span>
+                        </div>
+                    </div>
+                    <div class="module-actions">
+                        <button class="btn btn-primary" onclick="startTraining('password-security')">
+                            Continue Training
+                        </button>
+                    </div>
+                </div>
+
+                <div class="module-card" data-module="social-engineering">
+                    <div class="module-header">
+                        <h3>Social Engineering</h3>
+                        <span class="module-duration">20 min</span>
+                    </div>
+                    <div class="module-content">
+                        <p>Recognize and defend against social engineering attacks</p>
+                        <div class="module-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 100%"></div>
+                            </div>
+                            <span class="progress-text">Completed</span>
+                        </div>
+                    </div>
+                    <div class="module-actions">
+                        <button class="btn btn-secondary" onclick="retakeTraining('social-engineering')">
+                            Retake Training
+                        </button>
+                    </div>
+                </div>
+
+                <div class="module-card" data-module="data-protection">
+                    <div class="module-header">
+                        <h3>Data Protection</h3>
+                        <span class="module-duration">15 min</span>
+                    </div>
+                    <div class="module-content">
+                        <p>Understand how to protect sensitive data and maintain privacy</p>
+                        <div class="module-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 100%"></div>
+                            </div>
+                            <span class="progress-text">Completed</span>
+                        </div>
+                    </div>
+                    <div class="module-actions">
+                        <button class="btn btn-secondary" onclick="retakeTraining('data-protection')">
+                            Retake Training
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Training Modal -->
+            <div id="training-modal" class="modal" style="display: none;">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2 id="modal-title">Training Module</h2>
+                        <button class="modal-close" onclick="closeTrainingModal()">&times;</button>
+                    </div>
+                    <div class="modal-body">
+                        <div id="training-content">
+                            <!-- Training content will be loaded here -->
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button class="btn btn-secondary" onclick="closeTrainingModal()">Close</button>
+                        <button class="btn btn-primary" id="next-btn" onclick="nextTrainingStep()">Next</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- AI Assistant Section -->
+        <section id="chatbot" class="content-section">
+            <div class="section-header">
+                <h1>AI Security Assistant</h1>
+                <p>Intelligent threat analysis and real-time security guidance</p>
+            </div>
+
+            <div class="ai-assistant-container">
+                <div class="assistant-header">
+                    <div class="assistant-avatar">
+                        <div class="avatar-glow"></div>
+                        <i class="fas fa-robot"></i>
+                        <div class="ai-pulse"></div>
+                    </div>
+                    <div class="assistant-info">
+                        <h3>CyberAI Assistant</h3>
+                        <div class="assistant-status">
+                            <div class="status-dot active"></div>
+                            <span>Online & Ready</span>
+                        </div>
+                        <div class="ai-capabilities">
+                            <span class="capability">Threat Analysis</span>
+                            <span class="capability">Security Guidance</span>
+                            <span class="capability">Real-time Monitoring</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chat-interface">
+                    <div class="chat-messages" id="chatbot-messages">
+                        <div class="message bot-message">
+                            <div class="message-avatar">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <div class="message-content">
+                                <div class="message-header">
+                                    <span class="sender">CyberAI</span>
+                                    <span class="timestamp">Just now</span>
+                                </div>
+                                <p>Hello! I'm your AI-powered cybersecurity assistant. I can help you with threat analysis, security best practices, and real-time monitoring. How can I assist you today?</p>
+                                <div class="message-actions">
+                                    <button class="action-btn" onclick="askQuestion('threat-analysis')">
+                                        <i class="fas fa-search"></i> Analyze Threats
+                                    </button>
+                                    <button class="action-btn" onclick="askQuestion('security-scan')">
+                                        <i class="fas fa-shield-alt"></i> Security Scan
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="quick-actions">
+                        <button class="quick-action-btn" onclick="askQuestion('phishing')">
+                            <i class="fas fa-fish"></i>
+                            <span>Phishing Detection</span>
+                        </button>
+                        <button class="quick-action-btn" onclick="askQuestion('passwords')">
+                            <i class="fas fa-key"></i>
+                            <span>Password Security</span>
+                        </button>
+                        <button class="quick-action-btn" onclick="askQuestion('malware')">
+                            <i class="fas fa-bug"></i>
+                            <span>Malware Protection</span>
+                        </button>
+                        <button class="quick-action-btn" onclick="askQuestion('report')">
+                            <i class="fas fa-exclamation-triangle"></i>
+                            <span>Report Incident</span>
+                        </button>
+                    </div>
+
+                    <div class="chat-input">
+                        <div class="input-container">
+                            <div class="input-wrapper">
+                                <input type="text" id="chat-input" placeholder="Ask me about cybersecurity threats, best practices, or request a security analysis...">
+                                <button id="send-btn" onclick="sendMessage()">
+                                    <i class="fas fa-paper-plane"></i>
+                                </button>
+                            </div>
+                            <div class="input-suggestions">
+                                <span class="suggestion" onclick="setInput('How can I improve my password security?')">Password security tips</span>
+                                <span class="suggestion" onclick="setInput('Analyze my network for vulnerabilities')">Network analysis</span>
+                                <span class="suggestion" onclick="setInput('What are the latest phishing techniques?')">Latest threats</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Report Issue Modal -->
+            <div id="report-modal" class="modal" style="display: none;">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2>Report Security Issue</h2>
+                        <button class="modal-close" onclick="closeReportModal()">&times;</button>
+                    </div>
+                    <div class="modal-body">
+                        <form id="report-form">
+                            <div class="form-group">
+                                <label for="issue-type">Issue Type</label>
+                                <select id="issue-type" required>
+                                    <option value="">Select issue type</option>
+                                    <option value="phishing">Phishing Email</option>
+                                    <option value="malware">Malware/Suspicious File</option>
+                                    <option value="unauthorized-access">Unauthorized Access</option>
+                                    <option value="data-breach">Data Breach</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="issue-description">Description</label>
+                                <textarea id="issue-description" rows="4" placeholder="Describe the security issue in detail..." required></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="urgency">Urgency Level</label>
+                                <select id="urgency" required>
+                                    <option value="">Select urgency</option>
+                                    <option value="low">Low</option>
+                                    <option value="medium">Medium</option>
+                                    <option value="high">High</option>
+                                    <option value="critical">Critical</option>
+                                </select>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="modal-footer">
+                        <button class="btn btn-secondary" onclick="closeReportModal()">Cancel</button>
+                        <button class="btn btn-primary" onclick="submitReport()">Submit Report</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <!-- Loading Overlay -->
+    <div id="loading-overlay" class="loading-overlay" style="display: none;">
+        <div class="loading-spinner">
+            <i class="fas fa-spinner fa-spin"></i>
+            <p>Analyzing...</p>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.7.2/socket.io.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,338 @@
+{
+  "meta": {
+    "title": "CyberNetra – Vigilance Beyond Vision"
+  },
+  "nav": {
+    "logo": "CyberNetra",
+    "dashboard": "Dashboard",
+    "threatDetection": "Threat Detection",
+    "training": "Training",
+    "aiAssistant": "AI Assistant",
+    "campaigns": "Awareness Campaigns",
+    "gameplay": "Digital Detective",
+    "phishingSimulator": "Phishing Simulator"
+  },
+  "hero": {
+    "title": "Police Command Task Force",
+    "subtitle": "Official mission interface for cyber police officers, academy cadets, and digital forensics teams. Run coordinated takedowns, preserve evidence, and broadcast cyber alerts with law-enforcement rigor.",
+    "enterCommand": "Enter Command",
+    "scanEvidence": "Scan Evidence",
+    "casesAnalyzed": "Cases Analyzed",
+    "evidenceLogged": "Evidence Logged",
+    "averageResponse": "Average Response"
+  },
+  "caution": {
+    "tapeText": "CYBER ALERT — DO NOT SHARE DATA — DIGITAL CRIME SCENE — SECURE CHANNELS ONLY",
+    "tape": "CYBER ALERT — DO NOT SHARE DATA — DIGITAL CRIME SCENE — SECURE CHANNELS ONLY",
+    "message": "Active Investigation: All transmissions monitored by the Police Cyber Crime Unit."
+  },
+  "missionPillars": {
+    "badge": "Cyber Police Directive 07",
+    "title": "Mission Pillars",
+    "description": "Each division keeps our cadets sharp—combining law enforcement discipline, cybersecurity expertise, and student-friendly storytelling to make every lesson feel like an official operation.",
+    "digitalPatrols": {
+      "title": "Digital Patrols",
+      "description": "Live dashboards visualize campus-wide alerts, flag anomalies, and replay incident footage to reinforce smarter decisions.",
+      "features": [
+        "Adaptive alert levels",
+        "Geo-tagged incidents",
+        "Threat playback timelines"
+      ]
+    },
+    "forensicsLab": {
+      "title": "Forensics Lab",
+      "description": "Students dissect phishing samples, decrypt metadata, and compare evidence with real-world police case files.",
+      "features": [
+        "Packet capture stories",
+        "Artifact heatmaps",
+        "Case dossier exports"
+      ]
+    },
+    "cadetAcademy": {
+      "title": "Cadet Academy",
+      "description": "Level-based training routes gamify awareness, awarding badges for precision, teamwork, and mission readiness.",
+      "features": [
+        "Scenario-based quizzes",
+        "Badge & ribbon system",
+        "Mentor feedback loops"
+      ]
+    },
+    "incidentDesk": {
+      "title": "Incident Desk",
+      "description": "Rapid triage templates guide students through escalation scripts, evidence uploads, and communication drills.",
+      "features": [
+        "One-click escalation",
+        "Secure evidence vault",
+        "Ready-to-send briefings"
+      ]
+    },
+    "ribbon": {
+      "cadetFocus": "Cadet Focus",
+      "cadetFocusValue": "Middle & High School",
+      "missionTempo": "Mission Tempo",
+      "missionTempoValue": "24/7 Monitoring",
+      "secureNodes": "Secure Nodes",
+      "secureNodesValue": "56 Smart Campuses",
+      "leadAgency": "Lead Agency",
+      "leadAgencyValue": "Cyber Police Alliance"
+    }
+  },
+  "investigation": {
+    "title": "Investigation Control Deck",
+    "subtitle": "Deploy shield-grade modules built for cyber police investigators, digital forensics examiners, and campus response chiefs.",
+    "threatSurveillance": {
+      "title": "Threat Surveillance Desk",
+      "description": "Cross-reference campus telemetry with law-enforcement intel feeds, broadcast alerts, and trigger blue-siren lockdowns.",
+      "features": [
+        "Shield-ready dashboards",
+        "Live patrol modes",
+        "AI escalation tips"
+      ]
+    },
+    "evidenceChain": {
+      "title": "Evidence & Chain of Custody",
+      "description": "Secure locker for packet captures, device dumps, and student reports with audit trails designed for court-ready cases.",
+      "features": [
+        "Tamper-proof lockers",
+        "Custody manifests",
+        "Rapid export packs"
+      ]
+    },
+    "incidentBriefing": {
+      "title": "Incident Briefing Studio",
+      "description": "Generate official reports, share caution-tape advisories, and preload mentor guidance for student awareness drills.",
+      "features": [
+        "Alert templates",
+        "Cadet briefing packs",
+        "Response playbooks"
+      ]
+    }
+  },
+  "dashboard": {
+    "title": "Security Command Center",
+    "subtitle": "Real-time threat monitoring and AI-driven security analytics",
+    "autoRefresh": "Auto Refresh: Off",
+    "autoRefreshOn": "Auto Refresh: On",
+    "systemStatus": "System Status",
+    "secure": "Secure",
+    "allSystemsOperational": "All systems operational",
+    "threatsBlocked": "Threats Blocked",
+    "today": "Today",
+    "fromYesterday": "from yesterday",
+    "teamTraining": "Team Training",
+    "complete": "Complete",
+    "responseTime": "Response Time",
+    "average": "Average",
+    "improvement": "improvement",
+    "aiSecurityScore": "AI Security Score",
+    "aiPowered": "AI Powered",
+    "securityScore": "Security Score",
+    "threatLevel": "Threat Level",
+    "low": "Low",
+    "riskAssessment": "Risk Assessment",
+    "minimal": "Minimal",
+    "realtimeThreats": "Real-time Threats",
+    "live": "Live",
+    "phishingAttempt": "Phishing Attempt",
+    "minAgo": "min ago",
+    "blocked": "Blocked",
+    "malwareDetection": "Malware Detection",
+    "suspiciousLogin": "Suspicious Login",
+    "investigating": "Investigating",
+    "networkActivity": "Network Activity",
+    "threatsBlockedWeek": "Threats Blocked",
+    "thisWeek": "this week",
+    "phishingAttempts": "Phishing Attempts",
+    "monthToDate": "month to date",
+    "trainingCompleted": "Training Completed",
+    "completionRate": "completion rate",
+    "incidentsReported": "Incidents Reported",
+    "last30Days": "last 30 days",
+    "phishingAttemptsOverTime": "Phishing Attempts Over Time",
+    "recentSecurityAlerts": "Recent Security Alerts",
+    "date": "Date",
+    "type": "Type",
+    "status": "Status",
+    "action": "Action",
+    "phishingEmail": "Phishing Email",
+    "high": "High",
+    "medium": "Medium",
+    "review": "Review",
+    "loginAttempt": "Login Attempt",
+    "investigate": "Investigate",
+    "malwareAlert": "Malware Alert",
+    "view": "View"
+  },
+  "phishing": {
+    "title": "Phishing Detection",
+    "subtitle": "Analyze emails and URLs for potential phishing threats",
+    "emailAnalysis": "Email Analysis",
+    "senderEmail": "Sender Email",
+    "senderEmailPlaceholder": "sender@example.com",
+    "subject": "Subject",
+    "subjectPlaceholder": "Email subject line",
+    "emailBody": "Email Body",
+    "emailBodyPlaceholder": "Paste the email content here...",
+    "analyzeEmail": "Analyze Email",
+    "urlAnalysis": "URL Analysis",
+    "suspiciousUrl": "Suspicious URL",
+    "urlPlaceholder": "https://suspicious-website.com",
+    "analyzeUrl": "Analyze URL",
+    "analysisResults": "Analysis Results",
+    "confidence": "Confidence",
+    "detectedThreats": "Detected Threats:",
+    "recommendations": "Recommendations:"
+  },
+  "training": {
+    "title": "Security Training",
+    "subtitle": "Enhance your team's cybersecurity awareness",
+    "yourTrainingProgress": "Your Training Progress:",
+    "badgesEarned": "Badges Earned:",
+    "motivationalMessage": "You're 1 step away from completing Level 1!",
+    "trainingModule": "Training Module",
+    "close": "Close",
+    "next": "Next",
+    "phishingAwareness": {
+      "title": "Phishing Awareness",
+      "duration": "15 min",
+      "description": "Learn to identify and avoid phishing attacks through real-world examples",
+      "notStarted": "Not Started",
+      "startTraining": "Start Training",
+      "inProgress": "In Progress",
+      "continueTraining": "Continue Training",
+      "completed": "Completed",
+      "retakeTraining": "Retake Training"
+    },
+    "passwordSecurity": {
+      "title": "Password Security",
+      "duration": "10 min",
+      "description": "Master password creation and management best practices"
+    },
+    "socialEngineering": {
+      "title": "Social Engineering",
+      "duration": "20 min",
+      "description": "Recognize and defend against social engineering attacks"
+    },
+    "dataProtection": {
+      "title": "Data Protection",
+      "duration": "15 min",
+      "description": "Understand how to protect sensitive data and maintain privacy"
+    }
+  },
+  "chatbot": {
+    "title": "AI Security Assistant",
+    "subtitle": "Intelligent threat analysis and real-time security guidance",
+    "assistantName": "CyberAI Assistant",
+    "onlineReady": "Online & Ready",
+    "capabilities": {
+      "threatAnalysis": "Threat Analysis",
+      "securityGuidance": "Security Guidance",
+      "realtimeMonitoring": "Real-time Monitoring"
+    },
+    "greeting": "Hello! I'm your AI-powered cybersecurity assistant. I can help you with threat analysis, security best practices, and real-time monitoring. How can I assist you today?",
+    "analyzeThreats": "Analyze Threats",
+    "securityScan": "Security Scan",
+    "phishingDetection": "Phishing Detection",
+    "passwordSecurity": "Password Security",
+    "malwareProtection": "Malware Protection",
+    "reportIncident": "Report Incident",
+    "placeholder": "Ask me about cybersecurity threats, best practices, or request a security analysis...",
+    "suggestions": {
+      "passwordSecurity": "Password security tips",
+      "networkAnalysis": "Network analysis",
+      "latestThreats": "Latest threats"
+    },
+    "reportModal": {
+      "title": "Report Security Issue",
+      "issueType": "Issue Type",
+      "selectIssueType": "Select issue type",
+      "phishingEmail": "Phishing Email",
+      "malware": "Malware/Suspicious File",
+      "unauthorizedAccess": "Unauthorized Access",
+      "dataBreach": "Data Breach",
+      "other": "Other",
+      "description": "Description",
+      "describeIssue": "Describe the security issue in detail...",
+      "urgency": "Urgency Level",
+      "selectUrgency": "Select urgency",
+      "low": "Low",
+      "medium": "Medium",
+      "high": "High",
+      "critical": "Critical",
+      "cancel": "Cancel",
+      "submitReport": "Submit Report"
+    }
+  },
+  "user": {
+    "demoUser": "Demo User",
+    "online": "Online"
+  },
+  "common": {
+    "cyberTips": "Cyber Tips",
+    "analyzing": "Analyzing...",
+    "justNow": "Just now"
+  },
+  "campaigns": {
+    "title": "Awareness Campaign Integration",
+    "subtitle": "Generate QR codes and referral links to spread cyber safety awareness in your community",
+    "badge": "Official Campaign Portal",
+    "cautionMessage": "Share responsibly. All campaign materials are monitored by the Cyber Police Task Force.",
+    "participationTitle": "Campaign Participation",
+    "participationDescription": "Join the mission to spread cyber safety awareness. Generate QR codes and referral links to share with your community.",
+    "qrCodesTitle": "QR Codes",
+    "qrCodesDescription": "Generate QR codes for quick sharing and easy access to cyber safety resources.",
+    "shareWebsite": "Share Website",
+    "shareWebsiteDesc": "Scan to share this cyber safety portal with others",
+    "joinCampaign": "Join Campaign",
+    "joinCampaignDesc": "Scan to join our cyber safety awareness campaign",
+    "cyberResources": "Cyber Safety Resources",
+    "resourcesDesc": "Scan to access cyber safety resources and training materials",
+    "download": "Download",
+    "copyLink": "Copy Link",
+    "referralLinksTitle": "Referral Links",
+    "referralLinksDescription": "Create unique referral links to track community participation and encourage sharing.",
+    "referralName": "Your Name / Organization",
+    "referralNamePlaceholder": "Enter your name or organization",
+    "generateLink": "Generate Referral Link",
+    "yourReferralLink": "Your Referral Link",
+    "copy": "Copy",
+    "clicks": "Clicks:",
+    "referrals": "Referrals:",
+    "totalQRScans": "Total QR Scans",
+    "totalReferrals": "Total Referrals",
+    "totalShares": "Total Shares",
+    "activeParticipants": "Active Participants"
+  },
+  "gameplay": {
+    "title": "Digital Detective Mission Center",
+    "subtitle": "Solve cyber crimes, gather evidence, and protect the digital realm as a Cyber Defender",
+    "yourRank": "Your Rank",
+    "ranks": {
+      "cadet": "Cadet",
+      "officer": "Officer",
+      "inspector": "Inspector",
+      "commander": "Cyber Commander"
+    },
+    "nextRank": "Next: Officer",
+    "badges": "Badges",
+    "missionsCompleted": "Missions",
+    "points": "Points",
+    "dayStreak": "Day Streak",
+    "badgesCollection": "Badges Collection",
+    "activeMissions": "Active Missions",
+    "newCaseAvailable": "New case available!",
+    "caseFile": "Case File",
+    "evidenceCollection": "Evidence Collection",
+    "close": "Close",
+    "submitMission": "Submit Investigation",
+    "gatherEvidence": "Gather and analyze the following evidence:",
+    "missionTypes": {
+      "phishing": "Phishing",
+      "password": "Password",
+      "data-protection": "Data Protection",
+      "decoding": "Decoding"
+    },
+    "badgeReward": "Badge"
+  }
+}
+
